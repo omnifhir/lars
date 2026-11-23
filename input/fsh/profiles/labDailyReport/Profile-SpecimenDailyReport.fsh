@@ -15,3 +15,4 @@ Description: "此每日通報個案檢驗檢體(Specimen DailyReport LARS)Profil
 * type from LARSSpecimenTypeVS (required)
 
 * subject only Reference(PatientDailyReport)
+* subject ^short = "個案資料"

@@ -24,6 +24,7 @@ Description: "此每日通報個案檢驗檢查Code=99999(Observation DailyRepor
 * code.coding[LARSLOINCObservationCode].display = "無LOINC code可對應使用"
 
 * subject only Reference(PatientDailyReport)
+* subject ^short = "個案資料"
 
 * method 1..1 MS 
 * method ^short = "LOINC檢驗方法，即LOINC Method；若無法填寫請填入 M999:NULL (Method not specified)。"

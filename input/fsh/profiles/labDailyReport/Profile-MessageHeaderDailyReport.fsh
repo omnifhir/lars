@@ -8,10 +8,12 @@ Description: "此每日通報個案通報訊息(MessageHeader DailyReport LARS)P
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 
 * sender only Reference(OrganizationLARS)
+* sender ^short = "發送單位（醫療院所）"
 
 * source 1..1 MS
 * source.endpoint 1..1 MS
 
-* focus 1..5 MS
-* focus only Reference(ConditionDailyReport)
+* focus 1..1 MS
+* focus only Reference(DiagnosticReportDailyReport)
+* focus ^short = "每日通報個案檢驗報告"
 

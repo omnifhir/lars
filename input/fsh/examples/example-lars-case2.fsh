@@ -115,11 +115,18 @@ Usage: #example
 	<p>
 		<b>就醫日期</b>：2026-11-03 10:30:00+0800
 	</p>
+	<p>
+		<b>就醫診斷</b>：
+	</p>
+	<ul>
+		<li><a href=\"Condition-condition-lars-case2.html\">Condition/condition-lars-case2</a> \"XXXX\"</li>
+	</ul>
 </div>"
 * status = #finished
 * class = $ActCode#AMB "ambulatory"
 * subject = Reference(patient-lars-case2)
 * period.start = "2026-11-03T10:30:00+08:00"
+* diagnosis[0].condition = Reference(condition-lars-case2)
 
 Instance: condition-lars-case2
 InstanceOf: ConditionDailyReport
@@ -322,13 +329,13 @@ Usage: #example
 		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/1101010012
 	</p>
 	<p>
-		<b>訊息焦點</b>：<a href=\"Condition-condition-lars-case2.html\">Condition/condition-lars-case2</a> \"XXXX\"
+		<b>訊息焦點</b>：<a href=\"DiagnosticReport-diagnosticreport-lars-case2.html\">DiagnosticReport/diagnosticreport-lars-case2</a> \"Laboratory report\"
 	</p>
 </div>"
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 * sender = Reference(organization-lars-case2)
 * source.endpoint = "https://cdc.gov.tw/lars/source/1101010012"
-* focus = Reference(condition-lars-case2)
+* focus = Reference(diagnosticreport-lars-case2)
 
 Instance: bundle-lars-case2
 InstanceOf: BundleDailyReport

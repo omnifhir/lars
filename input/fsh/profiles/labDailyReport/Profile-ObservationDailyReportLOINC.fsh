@@ -22,6 +22,7 @@ Description: "此每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyRe
 
 
 * subject only Reference(PatientDailyReport)
+* subject ^short = "個案資料"
 
 
 * effectiveDateTime 1..1 MS

@@ -28,9 +28,9 @@ Usage: #definition
 * group.element[=].target.equivalence = #equivalent
 * group.element[2].code = #03
 * group.element[=].display = "住院"
-* group.element[=].target.code = #NONAC
-* group.element[=].target.display = "inpatient non-acute"
-* group.element[=].target.equivalence = #relatedto
+* group.element[=].target.code = #IMP
+* group.element[=].target.display = "inpatient encounter"
+* group.element[=].target.equivalence = #equivalent
 
 * group.element[3].code = #09
 * group.element[=].display = "健檢、洗腎或其他"

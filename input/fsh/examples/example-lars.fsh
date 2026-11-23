@@ -119,11 +119,26 @@ Usage: #example
 	<p>
 		<b>就醫日期</b>：2018-01-23 15:15:00+0800
 	</p>
+	<p>
+		<b>就醫診斷</b>：
+	</p>
+	<ul>
+		<li><a href=\"Condition-condition-lars-daily-report-example-1.html\">Condition/condition-lars-daily-report-example-1</a> \"沙門桿菌腸炎\"</li>
+		<li><a href=\"Condition-condition-lars-daily-report-example-2.html\">Condition/condition-lars-daily-report-example-2</a> \"沙門桿菌敗血症\"</li>
+		<li><a href=\"Condition-condition-lars-daily-report-example-3.html\">Condition/condition-lars-daily-report-example-3</a> \"局部沙門桿菌感染\"</li>
+		<li><a href=\"Condition-condition-lars-daily-report-example-4.html\">Condition/condition-lars-daily-report-example-4</a> \"其他特定之沙門桿菌感染\"</li>
+		<li><a href=\"Condition-condition-lars-daily-report-example-5.html\">Condition/condition-lars-daily-report-example-5</a> \"沙門桿菌感染\"</li>
+	</ul>
 </div>"
 * status = #finished
 * class = $ActCode#AMB "ambulatory"
 * subject = Reference(patient-lars-example)
 * period.start = "2018-01-23T15:15:00+08:00"
+* diagnosis[0].condition = Reference(condition-lars-daily-report-example-1)
+* diagnosis[1].condition = Reference(condition-lars-daily-report-example-2)
+* diagnosis[2].condition = Reference(condition-lars-daily-report-example-3)
+* diagnosis[3].condition = Reference(condition-lars-daily-report-example-4)
+* diagnosis[4].condition = Reference(condition-lars-daily-report-example-5)
 
 Instance: condition-lars-daily-report-example-1
 InstanceOf: ConditionDailyReport
@@ -509,24 +524,13 @@ Usage: #example
 		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/1101100011
 	</p>
 	<p>
-		<b>訊息焦點</b>：
+		<b>訊息焦點</b>：<a href=\"DiagnosticReport-diagnosticreport-lars-daily-report-case4.html\">DiagnosticReport/diagnosticreport-lars-daily-report-case4</a> \"Laboratory report\"
 	</p>
-	<ul>
-		<li><a href=\"Condition-condition-lars-daily-report-example-1.html\">Condition/condition-lars-daily-report-example-1</a> \"沙門桿菌腸炎\"</li>
-		<li><a href=\"Condition-condition-lars-daily-report-example-2.html\">Condition/condition-lars-daily-report-example-2</a> \"沙門桿菌敗血症\"</li>
-		<li><a href=\"Condition-condition-lars-daily-report-example-3.html\">Condition/condition-lars-daily-report-example-3</a> \"局部沙門桿菌感染\"</li>
-		<li><a href=\"Condition-condition-lars-daily-report-example-4.html\">Condition/condition-lars-daily-report-example-4</a> \"其他特定之沙門桿菌感染\"</li>
-		<li><a href=\"Condition-condition-lars-daily-report-example-5.html\">Condition/condition-lars-daily-report-example-5</a> \"沙門桿菌感染\"</li>
-	</ul>
 </div>"
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 * sender = Reference(organization-lars-example)
 * source.endpoint = "https://cdc.gov.tw/lars/source/1101100011"
-* focus[0] = Reference(condition-lars-daily-report-example-1)
-* focus[1] = Reference(condition-lars-daily-report-example-2)
-* focus[2] = Reference(condition-lars-daily-report-example-3)
-* focus[3] = Reference(condition-lars-daily-report-example-4)
-* focus[4] = Reference(condition-lars-daily-report-example-5)
+* focus = Reference(diagnosticreport-lars-daily-report-case4)
 
 Instance: bundle-lars-daily-report-example
 InstanceOf: BundleDailyReport

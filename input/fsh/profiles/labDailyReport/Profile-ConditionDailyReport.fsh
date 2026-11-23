@@ -12,7 +12,8 @@ Description: "此每日通報個案檢驗疾病(Condition DailyReport LARS)Profi
 * category ^short = "【此欄位為FHIR必填欄位】" 
 
 * subject MS
-* subject only Reference(PatientDailyReport) 
+* subject only Reference(PatientDailyReport)
+* subject ^short = "個案資料"
 
 * code.coding[icd9-cm-2001] 0..0
 * code.coding[absentOrUnknownProblem] 0..0
@@ -21,7 +22,8 @@ Description: "此每日通報個案檢驗疾病(Condition DailyReport LARS)Profi
 * code.text  ^short = "若於發檢驗報告時，院內尚未有診斷碼記錄，請先填入「XXXX」，待醫師開立診斷碼後，須更新該筆資料。"
 
 * encounter 1..1 MS 
-* encounter only Reference(EncounterDailyReport) 
+* encounter only Reference(EncounterDailyReport)
+* encounter ^short = "就醫資料"
 * code 1..1 MS
 * code obeys condition-code-or-text
 * code ^short = "診斷代碼"

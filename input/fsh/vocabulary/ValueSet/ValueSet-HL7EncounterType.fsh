@@ -12,4 +12,4 @@ Description: "「Hl7 ActEncounterCode + CDC-LARS系統-就醫類型」值集；�
 
 * $ActEncounterCode#AMB
 * $ActEncounterCode#EMER
-* $ActEncounterCode#NONAC
+* $ActEncounterCode#IMP
