@@ -388,7 +388,7 @@ Usage: #example
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-example.html\">Patient/patient-lars-example</a> \"TEST\"
 	</p>
 	<p>
-		<b>檢驗日期</b>：2018-01-23 15:15:00+0800
+		<b>檢驗報告日期時間</b>：2018-01-23 15:15:00+0800
 	</p>
 	<p>
 		<b>檢驗結果</b>：Salmonella enterica
@@ -414,7 +414,7 @@ Usage: #example
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
 * code.coding[LOINCObservationCode] = $LOINC#600-7 "Bacteria identified in Blood by Culture"
 * subject = Reference(patient-lars-example)
-* effectiveDateTime = "2018-01-23T15:15:00+08:00"
+* issued = "2018-01-23T15:15:00.000+08:00"
 * valueString = "Salmonella enterica"
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#POS "Positive"
 * referenceRange.text = "無參考值"
@@ -494,7 +494,7 @@ Usage: #example
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
 * code.coding[LARSLOINCObservationCode] = LARSCodeCS#99999 "無LOINC code可對應使用"
 * subject = Reference(patient-lars-example)
-* effectiveDateTime = "2018-01-23T15:15:00+08:00"
+* issued = "2018-01-23T15:15:00.000+08:00"
 * valueQuantity.value = 160
 * valueQuantity.unit = "titer"
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#POS "Positive"

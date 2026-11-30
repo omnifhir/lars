@@ -300,7 +300,7 @@ Usage: #example
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
 * code.coding[LARSLOINCObservationCode] = LARSCodeCS#99999 "無LOINC code可對應使用"
 * subject = Reference(patient-lars-case2)
-* effectiveDateTime = "2026-11-03T15:00:00+08:00"
+* issued = "2026-11-03T15:00:00.000+08:00"
 * valueString = "Negative"
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#NEG "Negative"
 * method = LARSLabMethodCS#M071 "Immune diffusion"

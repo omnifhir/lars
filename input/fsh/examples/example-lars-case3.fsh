@@ -105,7 +105,7 @@ Usage: #example
 		<b>就醫狀態</b>：finished
 	</p>
 	<p>
-		<b>就醫類型</b>：住院 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ActCode\">ActCode</a>#NONAC) </span>
+		<b>就醫類型</b>：住院 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ActCode\">ActCode</a>#IMP) </span>
 	</p>
 	<p>
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-case3.html\">Patient/patient-lars-case3</a> \"範例三\"
@@ -121,7 +121,7 @@ Usage: #example
 	</ul>
 </div>"
 * status = #finished
-* class = $ActCode#NONAC "inpatient non-acute"
+* class = $ActCode#IMP "inpatient encounter"
 * subject = Reference(patient-lars-case3)
 * period.start = "2026-11-03T10:30:00+08:00"
 * diagnosis[0].condition = Reference(condition-lars-case3)
@@ -298,7 +298,7 @@ Usage: #example
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
 * code.coding[LARSLOINCObservationCode] = LARSCodeCS#99999 "無LOINC code可對應使用"
 * subject = Reference(patient-lars-case3)
-* effectiveDateTime = "2026-11-03T15:00:00+08:00"
+* issued = "2026-11-03T15:00:00.000+08:00"
 * valueString = "Influenza A：Positive"
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#POS "Positive"
 * method = LARSLabMethodCS#M050 "Enzyme Immunoassay.rapid"

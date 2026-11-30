@@ -13,7 +13,7 @@ Description: "此每日通報個案就醫資料(Encounter DailyReport LARS)Profi
 * period.start 1..1 MS
 
 
-* class ^short = "就醫類型，AMB:門診 | EMER:急診 | NONAC:住院 | 09:健檢、洗腎或其他。" 
+* class ^short = "就醫類型，AMB:門診 | EMER:急診 | IMP:住院 | 09:健檢、洗腎或其他。" 
 * class from HL7EncounterTypeVS (required)
 
 * diagnosis 1..5 MS

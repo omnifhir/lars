@@ -229,7 +229,7 @@ Target: "https://cdc.gov.tw/lars/StructureDefinition/observation-lars-daily-repo
 * nhiCode -> "Observation.component:TWLaboratoryCategory.code"
 * inspectionMethod -> "Observation.method"
 * units -> "Observation.valueQuantity.unit"
-* inspectionReporttime -> "Observation.effectiveDateTime"
+* inspectionReporttime -> "Observation.issued"
 * inspectionResult -> "Observation.valueQuantity.value"
 * inspectionResult -> "Observation.valueString"
 * inspectionResult1 -> "Observation.component.valueString"

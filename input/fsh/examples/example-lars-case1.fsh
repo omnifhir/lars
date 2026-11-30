@@ -279,7 +279,7 @@ Usage: #example
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
 * code.coding[LOINCObservationCode] = $LOINC#595-9 "Bacteria identified in Abscess by Aerobe culture"
 * subject = Reference(patient-lars-case1)
-* effectiveDateTime = "2026-11-03T15:00:00+08:00"
+* issued = "2026-11-03T15:00:00.000+08:00"
 * valueString = "E. coli"
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#POS "Positive"
 * referenceRange.text = "ABCDEFG"

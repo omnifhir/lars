@@ -25,8 +25,8 @@ Description: "此每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyRe
 * subject ^short = "個案資料"
 
 
-* effectiveDateTime 1..1 MS
-* effectiveDateTime ^short = "檢驗報告日期時間(發檢驗報告後7日內須將資料上傳)，格式為 YYYYMMDDHHMM。"
+* issued 1..1 MS
+* issued ^short = "檢驗報告日期時間(發檢驗報告後7日內須將資料上傳)，格式為YYYY-MM-DDThh:mm:ss.sss+zz:zz，如：2025-11-20T14:30:00.000+08:00。"
 
 
 * value[x] 1..1 MS

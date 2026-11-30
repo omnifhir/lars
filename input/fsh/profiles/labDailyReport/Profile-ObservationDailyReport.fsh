@@ -32,8 +32,8 @@ Description: "此每日通報個案檢驗檢查Code=99999(Observation DailyRepor
 
 
 
-* effectiveDateTime 1..1 MS
-* effectiveDateTime ^short = "檢驗報告日期時間(發檢驗報告後7日內須將資料上傳)，格式為 YYYY-MM-DDThh:mm:ss+zz:zz。"
+* issued 1..1 MS
+* issued ^short = "檢驗報告日期時間(發檢驗報告後7日內須將資料上傳)，格式為YYYY-MM-DDThh:mm:ss.sss+zz:zz，如：2025-11-20T14:30:00.000+08:00。"
 
 * value[x] 1..1 MS
 * value[x] only Quantity or string
