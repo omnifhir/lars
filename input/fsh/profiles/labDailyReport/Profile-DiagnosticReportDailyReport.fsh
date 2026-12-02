@@ -12,6 +12,9 @@ Description: "此每日通報個案檢驗報告(DiagnosticReport DailyReport LAR
 
 * code = http://loinc.org#11502-2 "Laboratory report"
 
+* effectiveDateTime	 1..1 MS
+* effectiveDateTime ^short = "檢驗開立時間"
+
 * subject only Reference(PatientDailyReport)
 * subject ^short = "個案資料"
 
