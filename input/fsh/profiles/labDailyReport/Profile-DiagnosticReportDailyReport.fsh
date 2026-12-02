@@ -12,8 +12,8 @@ Description: "此每日通報個案檢驗報告(DiagnosticReport DailyReport LAR
 
 * code = http://loinc.org#11502-2 "Laboratory report"
 
-* effectiveDateTime	 1..1 MS
-* effectiveDateTime ^short = "檢驗開立時間"
+* issued 1..1 MS
+* issued ^short = "檢驗開立時間，格式為YYYY-MM-DDThh:mm:ss.sss+zz:zz，如：2025-11-20T14:30:00.000+08:00。"
 
 * subject only Reference(PatientDailyReport)
 * subject ^short = "個案資料"

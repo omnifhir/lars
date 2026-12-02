@@ -340,7 +340,7 @@ Usage: #example
 		<b>就醫資料</b>：<a href=\"Encounter-encounter-lars-daily-report-example.html\">Encounter/encounter-lars-daily-report-example</a>
 	</p>
 	<p>
-		<b>檢驗開立日期</b>：2018-02-01 11:00:00
+		<b>檢驗開立日期</b>：2018-02-01T11:00:00.000+08:00
 	</p>
 	<p>
 		<b>報告單位</b>：<a href=\"Organization-organization-lars-example.html\">Organization/organization-lars-example</a> \"台灣基督長老教會馬偕醫療財團法人馬偕紀念醫院\"
@@ -356,7 +356,7 @@ Usage: #example
 * code = http://loinc.org#11502-2 "Laboratory report"
 * subject = Reference(patient-lars-example)
 * encounter = Reference(encounter-lars-daily-report-example)
-* effectiveDateTime = "2018-02-01T11:00:00+08:00"
+* issued = "2018-02-01T11:00:00.000+08:00"
 * performer = Reference(organization-lars-example)
 * specimen = Reference(specimen-lars-example)
 * result = Reference(observation-lars-daily-report-loinc-example)

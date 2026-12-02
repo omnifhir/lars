@@ -203,7 +203,7 @@ Usage: #example
 		<b>就醫資料</b>：<a href=\"Encounter-encounter-lars-case1.html\">Encounter/encounter-lars-case1</a>
 	</p>
 	<p>
-		<b>檢驗開立日期</b>：2026-11-03 11:00:00+0800
+		<b>檢驗開立日期</b>：2026-11-03T11:00:00.000+08:00
 	</p>
 	<p>
 		<b>報告單位</b>：<a href=\"Organization-organization-lars-case1.html\">Organization/organization-lars-case1</a> \"醫事機構-0131060029\"
@@ -219,7 +219,7 @@ Usage: #example
 * code = http://loinc.org#11502-2 "Laboratory report"
 * subject = Reference(patient-lars-case1)
 * encounter = Reference(encounter-lars-case1)
-* effectiveDateTime = "2026-11-03T11:00:00+08:00"
+* issued = "2026-11-03T11:00:00.000+08:00"
 * performer = Reference(organization-lars-case1)
 * specimen = Reference(specimen-lars-case1)
 * result = Reference(observation-lars-case1-loinc)

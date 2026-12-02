@@ -213,7 +213,7 @@ Id: LARSDailyReportDiagnosticReport
 Title: "Mapping to LARS DiagnosticReport"
 Source: RlabDailyReportModel
 Target: "https://cdc.gov.tw/lars/StructureDefinition/diagnosticreport-lars-daily-report"
-* inspectionCreatetime -> "DiagnosticReport.effectiveDateTime"
+* inspectionCreatetime -> "DiagnosticReport.issued"
 * hospital -> "DiagnosticReport.performer"
 * idno -> "DiagnosticReport.subject"
 * medicalType -> "DiagnosticReport.encounter"
