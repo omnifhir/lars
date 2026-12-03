@@ -12,7 +12,7 @@ Description: "用於檢驗檢查（Observation）的LOINC資訊，包含LOINC代
 * value[x] 0..0
 * extension contains
 
-    loincComponent 0..1 MS and
+    loincComponent 1..1 MS and
     loincTime 1..1 MS and
     loincMeasure 1..1 MS and
     loincScale 1..1 MS

@@ -60,7 +60,6 @@ Description: "此每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyRe
 3. **分隔方式**：多筆備註資訊請以分號「;」區隔，例如：`ALT=10U/L;##01`。
 """
 
-
 * specimen ^short = "檢體種類"
 * specimen only Reference(SpecimenDailyReport)
 

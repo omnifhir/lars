@@ -66,6 +66,7 @@ Description: "此每日通報個案檢驗檢查Code=99999(Observation DailyRepor
 3. **分隔方式**：多筆備註資訊請以分號「;」區隔，例如：`ALT=10U/L;##01`。
 """
 
+* specimen 1..1 MS
 * specimen ^short = "LOINC檢體種類，即LOINC System；若無法填寫請填入 T999:XXX (To be specified in another part of the message)。"
 * specimen only Reference(SpecimenDailyReport)
 
