@@ -24,5 +24,6 @@ Description: "此每日通報個案檢驗報告(DiagnosticReport DailyReport LAR
 * encounter only Reference(EncounterDailyReport)
 * encounter ^short = "就醫類型"
 
+* result 1..1 MS
 * result only Reference(ObservationDailyReport or ObservationDailyReportLOINC)
 * result ^short = "檢驗檢查"
