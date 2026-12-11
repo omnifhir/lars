@@ -16,9 +16,11 @@ Description: "此每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyRe
 * code.coding contains
     LOINCObservationCode 1..1 MS
 * code.coding[LOINCObservationCode] ^short = "LOINC Code"
-* code.coding[LOINCObservationCode] from https://twcore.mohw.gov.tw/ig/twcore/ValueSet/loinc-observation-code (required)
+//* code.coding[LOINCObservationCode] from https://twcore.mohw.gov.tw/ig/twcore/ValueSet/loinc-observation-code (required)
+* code.coding[LOINCObservationCode] from LARSLOINCVS (required)
 * code.coding[LOINCObservationCode].system = "http://loinc.org"
 * code.coding[LOINCObservationCode].code 1..1
+* code from LARSLOINCVS
 
 
 * subject only Reference(PatientDailyReport)
