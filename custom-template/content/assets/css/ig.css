@@ -128,3 +128,21 @@
 .table-bordered th, .table-bordered td {
   border: 1px solid black;
 }
+
+  /* 限制 Notes 區塊寬度 */
+  #notes + div {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* 避免 JSON 程式碼超出 */
+  #notes ~ div pre {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  /* 限制 Notes 表格寬度 */
+  #notes ~ div table {
+    max-width: 100%;
+  }
