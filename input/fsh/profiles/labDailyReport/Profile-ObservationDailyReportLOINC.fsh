@@ -12,7 +12,7 @@ Description: "此每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyRe
 
 * code.coding ^slicing.discriminator.type = #pattern
 * code.coding ^slicing.discriminator.path = "system"
-* code.coding ^slicing.rules = #open
+* code.coding ^slicing.rules = #closed
 * code.coding contains
     LOINCObservationCode 1..1 MS
 * code.coding[LOINCObservationCode] ^short = "LOINC Code"

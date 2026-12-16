@@ -80,6 +80,7 @@ parameters:
   default-version: false
   apply-version: false
   pin-canonicals: pin-multiples
+  no-expansions-files: true
 #
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
 # │ The menu property will be used to generate the input/menu.xml file. The menu is represented    │

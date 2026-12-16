@@ -31,7 +31,7 @@ Description: "此每日通報個案基本資料(Patient DailyReport LARS)Profile
 * identifier[residentNumber] obeys resident-number
 * . obeys patient-gender-match
 
-* telecom 1..*
+
 * telecom.system = #phone
 * telecom ^slicing.discriminator.type = #value
 * telecom ^slicing.discriminator.path = "use"
