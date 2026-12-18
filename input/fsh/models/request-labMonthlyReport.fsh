@@ -8,15 +8,15 @@ Description: "實驗室資料自動通報之每日總收件數(labMonthlyReport)
 * hospital ^example.label = "醫事機構代碼"
 * hospital ^example.valueString = "1101100011"
 
-* nhiCode 1..1 string "健保批價碼" "健保批價碼"
+* nhiCode 1..1 code "健保批價碼" "健保批價碼"
 * nhiCode ^example.label = "健保批價碼"
 * nhiCode ^example.valueString = "06013C"
 
-* sampleType 1..1 string "檢體種類" "檢體種類"
+* sampleType 1..1 code "檢體種類" "檢體種類"
 * sampleType ^example.label = "檢體種類"
 * sampleType ^example.valueString = "T011"
 
-* sampleReceivetime 1..1 string "檢體收件日期" "檢體收件日期，格式為 YYYYMMDD。"
+* sampleReceivetime 1..1 dateTime "檢體收件日期" "檢體收件日期，格式為 YYYYMMDD。"
 * sampleReceivetime ^example.label = "檢體收件日期"
 * sampleReceivetime ^example.valueString = "20130801"
 

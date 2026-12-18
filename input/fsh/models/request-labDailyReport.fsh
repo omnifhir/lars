@@ -9,7 +9,7 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 * hsNo ^example.valueString = "20130801000001"
 
 
-* transferTime 1..1 string "通報資料傳輸時間" "通報資料傳輸時間，格式：YYYYMMDDHHMM。"
+* transferTime 1..1 instant "通報資料傳輸時間" "通報資料傳輸時間，格式：YYYYMMDDHHMM。"
 * transferTime ^example.label = "通報資料傳輸時間"
 * transferTime ^example.valueString = "201308011030"
 
@@ -29,11 +29,11 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 * idno ^example.label = "身分證字號、護照號碼、居留證號或暫用證號"
 * idno ^example.valueString = "A123456789"
 
-* sex 1..1 string "性別"
+* sex 1..1 code "性別"
 * sex ^example.label = "性別"
 * sex ^example.valueString = "01"
 
-* birthday 1..1 string "出生年" "出生年，格式為 YYYY"
+* birthday 1..1 date "出生年" "出生年，格式為 YYYY"
 * birthday ^example.label = "出生年"
 * birthday ^example.valueString = "1996"
 
@@ -53,35 +53,35 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 * residence ^example.label = "通訊地縣市鄉鎮代碼"
 * residence ^example.valueString = "0101"
 
-* diagnoseDay 1..1 string "就醫日期時間" "就醫日期時間，格式為 YYYYMMDDHHMM。"
+* diagnoseDay 1..1 dateTime "就醫日期時間" "就醫日期時間，格式為 YYYYMMDDHHMM。"
 * diagnoseDay ^example.label = "就醫日期時間"
 * diagnoseDay ^example.valueString = "201308010830"
 
-* medicalType 1..1 string "就醫類型" "就醫類型"
+* medicalType 1..1 code "就醫類型" "就醫類型"
 * medicalType ^example.label = "就醫類型"
 * medicalType ^example.valueString = "01"
 
-* diagnoseCode1 1..1 string "診斷代碼1" "診斷代碼1"
+* diagnoseCode1 1..1 code "診斷代碼1" "診斷代碼1"
 * diagnoseCode1 ^example.label = "診斷代碼1"
 * diagnoseCode1 ^example.valueString = "XXXX"
 
-* diagnoseCode2 0..1 string "診斷代碼2" "診斷代碼2"
+* diagnoseCode2 0..1 code "診斷代碼2" "診斷代碼2"
 * diagnoseCode2 ^example.label = "診斷代碼2"
 * diagnoseCode2 ^example.valueString = "XXXX"
 
-* diagnoseCode3 0..1 string "診斷代碼3" "診斷代碼3"
+* diagnoseCode3 0..1 code "診斷代碼3" "診斷代碼3"
 * diagnoseCode3 ^example.label = "診斷代碼3"
 * diagnoseCode3 ^example.valueString = "XXXX"
 
-* diagnoseCode4 0..1 string "診斷代碼4" "診斷代碼4"
+* diagnoseCode4 0..1 code "診斷代碼4" "診斷代碼4"
 * diagnoseCode4 ^example.label = "診斷代碼4"
 * diagnoseCode4 ^example.valueString = "XXXX"
 
-* diagnoseCode5 0..1 string "診斷代碼5" "診斷代碼5"
+* diagnoseCode5 0..1 code "診斷代碼5" "診斷代碼5"
 * diagnoseCode5 ^example.label = "診斷代碼5"
 * diagnoseCode5 ^example.valueString = "XXXX"
 
-* inspectionCreatetime 1..1 string "檢驗開立日期時間" "檢驗開立日期時間，格式為 YYYYMMDDHHMM。"
+* inspectionCreatetime 1..1 instant "檢驗開立日期時間" "檢驗開立日期時間，格式為 YYYYMMDDHHMM。"
 * inspectionCreatetime ^example.label = "檢驗開立日期時間"
 * inspectionCreatetime ^example.valueString = "201308010900"
 
@@ -89,23 +89,23 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 * inspectionSno ^example.label = "檢驗序號" 
 * inspectionSno ^example.valueString = "LAB201308010001"
 
-* inspectionItem 1..1 string "檢驗項目名稱" "檢驗項目名稱"
+* inspectionItem 1..1 code "檢驗項目名稱" "檢驗項目名稱"
 * inspectionItem ^example.label = "檢驗項目名稱"
 * inspectionItem ^example.valueString = "Salmsp001"
 
-* sampleReceivetime 1..1 string "檢體收件日期時間" "檢體收件日期時間，格式為 YYYYMMDDHHMM。"
+* sampleReceivetime 1..1 dateTime "檢體收件日期時間" "檢體收件日期時間，格式為 YYYYMMDDHHMM。"
 * sampleReceivetime ^example.label = "檢體收件日期時間"
 * sampleReceivetime ^example.valueString = "201308010930"
 
-* nhiCode 1..1 string "健保批價碼" "健保批價碼"
+* nhiCode 1..1 code "健保批價碼" "健保批價碼"
 * nhiCode ^example.label = "健保批價碼"
 * nhiCode ^example.valueString = "06013C"
 
-* sampleType 1..1 string "檢體種類" "檢體種類"
+* sampleType 1..1 code "檢體種類" "檢體種類"
 * sampleType ^example.label = "檢體種類"
 * sampleType ^example.valueString = "T011"
 
-* inspectionMethod 1..1 string "檢驗方法" "檢驗方法"
+* inspectionMethod 1..1 code "檢驗方法" "檢驗方法"
 * inspectionMethod ^example.label = "檢驗方法"
 * inspectionMethod ^example.valueString = "M049"
 
@@ -113,13 +113,13 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 * units ^example.label = "測量單位"
 * units ^example.valueString = "titer"
 
-* inspectionReporttime 1..1 string "檢驗報告日期時間" "檢驗報告日期時間，格式為 YYYYMMDDHHMM。"
+* inspectionReporttime 1..1 instant "檢驗報告日期時間" "檢驗報告日期時間，格式為 YYYYMMDDHHMM。"
 * inspectionReporttime ^example.label = "檢驗報告日期時間"
 * inspectionReporttime ^example.valueString = "201308011000"
 
-* inspectionResult 1..1 string "檢驗結果" "檢驗結果，文字描述。"
-* inspectionResult ^example.label = "檢驗結果"
-* inspectionResult ^example.valueString = "1ppm"
+* inspectionResult[x] 1..1 	decimal or string "檢驗結果" "檢驗結果，文字描述。"
+* inspectionResult[x] ^example.label = "檢驗結果"
+* inspectionResult[x] ^example.valueString = "1ppm"
 
 * inspectionResult1 0..1 string "抗藥性檢測結果" "抗藥性檢測結果，文字描述。"
 * inspectionResult1 ^example.label = "抗藥性檢測結果"
@@ -129,11 +129,11 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 * inspectionRef ^example.label = "檢驗參考值"
 * inspectionRef ^example.valueString = "<1:40"
 
-* interpretationResult 1..1 string "判讀後的檢驗結果" "判讀後的檢驗結果，經過與檢驗參考值比對後的檢驗結果。"
+* interpretationResult 1..1 code "判讀後的檢驗結果" "判讀後的檢驗結果，經過與檢驗參考值比對後的檢驗結果。"
 * interpretationResult ^example.label = "判讀後的檢驗結果"
 * interpretationResult ^example.valueString = "01"
 
-* memo 0..1 string "備註" "備註，文字描述。"
+* memo 0..1 markdown "備註" "備註，文字描述。"
 * memo ^example.label = "備註"
 * memo ^example.valueString = "無"
 
@@ -141,15 +141,15 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 * loincTime ^example.label = "LOINC檢驗時間屬性"
 * loincTime ^example.valueString = "T01"
 
-* loincMeasure 1..1 string "LOINC測量單位屬性" "LOINC測量單位屬性（可參考 LOINC 中 Property 的值）"
+* loincMeasure 1..1 code "LOINC測量單位屬性" "LOINC測量單位屬性（可參考 LOINC 中 Property 的值）"
 * loincMeasure ^example.label = "LOINC測量單位屬性"
 * loincMeasure ^example.valueString = "P01"
 
-* loincScale 1..1 string "LOINC檢驗單位屬性" "LOINC檢驗單位屬性（可參考 LOINC 中 Scale 的值）"
+* loincScale 1..1 code "LOINC檢驗單位屬性" "LOINC檢驗單位屬性（可參考 LOINC 中 Scale 的值）"
 * loincScale ^example.label = "LOINC檢驗單位屬性"
 * loincScale ^example.valueString = "S02"
 
-* loinc 0..1 string "LOINC代碼" "LOINC代碼"
+* loinc 0..1 code "LOINC代碼" "LOINC代碼"
 * loinc ^example.label = "LOINC代碼"
 * loinc ^example.valueString = "6584-7"
 
@@ -213,7 +213,8 @@ Id: LARSDailyReportDiagnosticReport
 Title: "Mapping to LARS DiagnosticReport"
 Source: RlabDailyReportModel
 Target: "https://cdc.gov.tw/lars/StructureDefinition/diagnosticreport-lars-daily-report"
-* inspectionCreatetime -> "DiagnosticReport.issued"
+* inspectionCreatetime -> "DiagnosticReport.extension[inspectionCreatetime].valueInstant"
+//* inspectionCreatetime -> "DiagnosticReport.issued"
 * hospital -> "DiagnosticReport.performer"
 * idno -> "DiagnosticReport.subject"
 * medicalType -> "DiagnosticReport.encounter"
@@ -230,8 +231,9 @@ Target: "https://cdc.gov.tw/lars/StructureDefinition/observation-lars-daily-repo
 * inspectionMethod -> "Observation.method"
 * units -> "Observation.valueQuantity.unit"
 * inspectionReporttime -> "Observation.issued"
-* inspectionResult -> "Observation.valueQuantity.value"
-* inspectionResult -> "Observation.valueString"
+* inspectionResult[x] -> "Observation.value[x]" "數值結果對應 valueQuantity.value；文字結果對應 valueString"
+//* inspectionResult[x] -> "Observation.valueQuantity.value" "檢驗結果為數值（decimal）時適用。"
+//* inspectionResult[x] -> "Observation.valueString" "檢驗結果為文字（string）時適用。"
 * inspectionResult1 -> "Observation.component.valueString"
 * inspectionRef -> "Observation.referenceRange"
 * interpretationResult -> "Observation.interpretation"

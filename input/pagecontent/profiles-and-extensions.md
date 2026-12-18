@@ -49,7 +49,7 @@
 #### Extensions
 以下[Extensions](http://hl7.org/fhir/R4/extensibility.html)已定義為本IG的一部分。
 - [LOINC Info](StructureDefinition-loinc-info-lars.html):LOINC代碼＋LOINC檢驗時間屬性＋LOINC測量單位屬性＋LOINC檢驗單位屬性
-
+- [Inspection CreateTime](StructureDefinition-inspection-createtime-lars.html):檢驗開立日期時間
 
 
 -----------------------------------------------------------

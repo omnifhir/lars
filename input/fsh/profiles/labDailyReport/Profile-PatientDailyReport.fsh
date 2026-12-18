@@ -5,6 +5,8 @@ Title: "每日通報個案基本資料(Patient DailyReport LARS)"
 Description: "此每日通報個案基本資料(Patient DailyReport LARS)Profile 說明本IG如何進一步定義臺灣核心-病患(TW Core Patient) Profile以呈現實驗室傳染病自動通報之個案基本資料。"
 * ^version = "0.0.1"
 
+* meta.profile 1..1
+
 * name 1..1
 * name[usual] ^short = "病患姓名"
 * name[usual] 1..1 MS
@@ -30,7 +32,7 @@ Description: "此每日通報個案基本資料(Patient DailyReport LARS)Profile
 
 * identifier[residentNumber] obeys resident-number
 * . obeys patient-gender-match
-
+* identifier[temp] obeys patient-temp-identifier
 
 * telecom.system = #phone
 * telecom ^slicing.discriminator.type = #value
@@ -68,3 +70,8 @@ Invariant: patient-gender-match
 Description: "gender依據identifier:idCardNumber第二位字符檢核男性與女性代碼 (1=male, 2=female)"
 Expression: "identifier.where(system = 'http://www.moi.gov.tw').value.exists() implies (identifier.where(system = 'http://www.moi.gov.tw').value.substring(1, 1) = '1' implies gender = 'male') and (identifier.where(system = 'http://www.moi.gov.tw').value.substring(1, 1) = '2' implies gender = 'female')"
 Severity: #warning
+
+Invariant: patient-temp-identifier
+Description: "證號暫用格式有誤，超過11個字"
+Expression: "value.length() <= 11"
+Severity: #error
