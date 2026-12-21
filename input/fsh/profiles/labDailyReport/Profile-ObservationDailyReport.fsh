@@ -2,10 +2,16 @@ Profile: ObservationDailyReport
 Parent: TWCoreObservationClinicalResult
 Id: observation-lars-daily-report
 Title: "每日通報個案檢驗檢查Code=99999(Observation DailyReport LARS)"
-Description: "此每日通報個案檢驗檢查Code=99999(Observation DailyReport LARS)Profile說明本IG如何進一步定義臺灣核心-臨床檢驗檢查(TW Core Observation Clinical Result) Profile，以呈現實驗室傳染病每日通報個案之檢驗檢查資料。"
+Description: """此每日通報個案檢驗檢查Code=99999(Observation DailyReport LARS)Profile說明本IG如何進一步定義臺灣核心-臨床檢驗檢查(TW Core Observation Clinical Result) Profile，以呈現實驗室傳染病每日通報個案之檢驗檢查資料。
+
+請依檢驗項目是否有合適的LOINC代碼，擇一使用下列Profile：
+
+- **有合適的LOINC代碼**：使用[每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyReport LARS (LOINC))](StructureDefinition-observation-lars-daily-report-loinc.html)
+
+- **無合適的LOINC代碼**：使用[每日通報個案檢驗檢查Code=99999(Observation DailyReport LARS)](StructureDefinition-observation-lars-daily-report.html)，`Observation.code` 固定填 `99999`（無LOINC code可對應使用）（即本Profile）
+"""
 * ^version = "0.0.1"
 
-* meta.profile 1..1
 
 * identifier ^short = "檢驗序號，醫院內部唯一的檢驗代碼。醫院端可自行組合所有相關代碼後上傳。例：檢驗管號+檢驗序號。"
 
@@ -31,8 +37,6 @@ Description: "此每日通報個案檢驗檢查Code=99999(Observation DailyRepor
 * method 1..1 MS 
 * method ^short = "LOINC檢驗方法，即LOINC Method；若無法填寫請填入 M999:NULL (Method not specified)。"
 * method from LARSLabMethodVS (required)
-
-
 
 * issued 1..1 MS
 * issued ^short = "檢驗報告日期時間(發檢驗報告後7日內須將資料上傳)，格式為YYYY-MM-DDThh:mm:ss.sss+zz:zz，如：2025-11-20T14:30:00.000+08:00。"
@@ -72,6 +76,7 @@ Description: "此每日通報個案檢驗檢查Code=99999(Observation DailyRepor
 * specimen ^short = "LOINC檢體種類，即LOINC System；若無法填寫請填入 T999:XXX (To be specified in another part of the message)。"
 * specimen only Reference(SpecimenDailyReport)
 
+* extension 1..1 MS
 * extension contains LOINCInfo named loinc 1..1 MS
 * extension[loinc] ^short = "LOINC代碼及檢驗時間、測量單位與檢驗單位屬性"
 

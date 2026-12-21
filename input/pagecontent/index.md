@@ -20,6 +20,12 @@
 
 #### 循序圖
 
+本IG之「每日通報」及「每日總收件數」皆屬檢驗通報事件，故`MessageHeader.eventCoding`採用相同之LOINC代碼`11502-2`（Laboratory report）。
+
+為明確區分不同通報情境，本IG已分別定義對應之Bundle Profile，並將`Bundle.meta.profile`設為必填欄位。醫療院所傳送資料時，須依通報情境填寫對應之Bundle Profile canonical URL；接收端應依據`Bundle.meta.profile`識別通報情境，並執行相應之資料驗證、分流、轉換及後續處理，而非透過`MessageHeader.eventCoding.code`判斷通報類型。
+
+若未提供有效之Bundle Profile識別資訊，或所宣告之Profile與實際資料結構不一致，接收端應回傳適當之錯誤訊息。
+
 ##### 一、實驗室傳染病每日通報個案上傳－DailyReport
 
 1. 醫療院所上傳實驗室傳染病每日通報個案資料至LARS系統（格式：[實驗室傳染病每日通報個案上傳（Bundle DailyReport LARS）](StructureDefinition-bundle-lars-daily-report.html)）。

@@ -290,10 +290,10 @@ Usage: #example
 		<b>健保檢驗項目</b>：流行性感冒A型病毒抗原<span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/medical-service-payment-tw\">全民健康保險醫療服務給付項目</a>#14065C) </span>
 	</p>
 </div>"
-* extension[loinc].extension[loincComponent].valueCoding = LARSLOINCComponentCS#Influv004 "Influenza virus A Ag"
-* extension[loinc].extension[loincTime].valueString = "Pt"
-* extension[loinc].extension[loincMeasure].valueCoding = LARSLOINCPropertyCS#P14 "Pr"
-* extension[loinc].extension[loincScale].valueCoding = LARSLOINCScaleCS#S02 "Ord"
+* extension[loinc].extension[loincComponent].valueCoding = $LOINC#LP38644-8 "Influenza virus A Ag"
+* extension[loinc].extension[loincTime].valueCoding = $LOINC#LP6960-1 "Pt"
+* extension[loinc].extension[loincMeasure].valueCoding = $LOINC#LP149220-8 "Pr"
+* extension[loinc].extension[loincScale].valueCoding = $LOINC#LP7751-3 "Ord"
 * identifier.value = "EE2200120003"
 * status = #final
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
@@ -328,13 +328,13 @@ Usage: #example
 		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/1101010021
 	</p>
 	<p>
-		<b>訊息焦點</b>：<a href=\"DiagnosticReport-diagnosticreport-lars-case3.html\">DiagnosticReport/diagnosticreport-lars-case3</a> \"Laboratory report\"
+		<b>訊息焦點</b>：<a href=\"Condition-condition-lars-case3.html\">Condition/condition-lars-case3</a> \"咳嗽\"
 	</p>
 </div>"
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 * sender = Reference(organization-lars-case3)
 * source.endpoint = "https://cdc.gov.tw/lars/source/1101010021"
-* focus = Reference(diagnosticreport-lars-case3)
+* focus = Reference(condition-lars-case3)
 
 Instance: bundle-lars-case3
 InstanceOf: BundleDailyReport

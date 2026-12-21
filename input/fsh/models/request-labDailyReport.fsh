@@ -159,7 +159,7 @@ Mapping: LARSDailyReportBundle
 Id: LARSDailyReportBundle
 Title: "Mapping to LARS Bundle"
 Source: RlabDailyReportModel
-Target: "http://hl7.org/fhir/StructureDefinition/Bundle"
+Target: "http://cdc.gov.tw/lars/StructureDefinition/Bundle"
 * hsNo -> "Bundle.identifier"
 * transferTime -> "Bundle.timestamp"
 
@@ -213,7 +213,7 @@ Id: LARSDailyReportDiagnosticReport
 Title: "Mapping to LARS DiagnosticReport"
 Source: RlabDailyReportModel
 Target: "https://cdc.gov.tw/lars/StructureDefinition/diagnosticreport-lars-daily-report"
-* inspectionCreatetime -> "DiagnosticReport.extension[inspectionCreatetime].valueInstant"
+* inspectionCreatetime -> "DiagnosticReport.extension[inspectionCreatetime].valueDateTime"
 //* inspectionCreatetime -> "DiagnosticReport.issued"
 * hospital -> "DiagnosticReport.performer"
 * idno -> "DiagnosticReport.subject"

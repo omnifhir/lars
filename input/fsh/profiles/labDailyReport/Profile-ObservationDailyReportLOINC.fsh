@@ -2,10 +2,16 @@ Profile: ObservationDailyReportLOINC
 Parent: TWCoreObservationClinicalResult
 Id: observation-lars-daily-report-loinc
 Title: "每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyReport LARS (LOINC))"
-Description: "此每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyReport LARS (LOINC))Profile 說明本 IG 如何進一步定義臺灣核心-臨床檢驗檢查（TW Core Observation Clinical Result）Profile，以呈現實驗室傳染病每日通報個案之檢驗檢查資料，並以 LOINC 編碼識別檢驗檢查項目。"
+Description: """此每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyReport LARS (LOINC))Profile 說明本 IG 如何進一步定義臺灣核心-臨床檢驗檢查（TW Core Observation Clinical Result）Profile，以呈現實驗室傳染病每日通報個案之檢驗檢查資料，並以 LOINC 編碼識別檢驗檢查項目。
+
+請依檢驗項目是否有合適的LOINC代碼，擇一使用下列Profile：
+
+- **有合適的LOINC代碼**：使用[每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyReport LARS (LOINC))](StructureDefinition-observation-lars-daily-report-loinc.html)（即本Profile）
+
+- **無合適的LOINC代碼**：使用[每日通報個案檢驗檢查Code=99999(Observation DailyReport LARS)](StructureDefinition-observation-lars-daily-report.html)，`Observation.code` 固定填 `99999`（無LOINC code可對應使用）
+"""
 * ^version = "0.0.1"
 
-* meta.profile 1..1
 
 * identifier ^short = "檢驗序號，醫院內部唯一的檢驗代碼。"
 
@@ -17,7 +23,8 @@ Description: "此每日通報個案檢驗檢查紀錄(LOINC)(Observation DailyRe
 * code.coding ^slicing.rules = #closed
 * code.coding contains
     LOINCObservationCode 1..1 MS
-* code.coding[LOINCObservationCode] ^short = "LOINC Code"
+* code.coding[LOINCObservationCode] ^short = "LOINC代碼；下列LOINC代碼已停用（deprecated），請依「LARS LOINC舊代碼對應新代碼」對應表改填新代碼：5187-0→106938-4；6556-5→78012-2；17969-7→630-4；48815-5→11483-5、16130-7、16131-5。"
+* code.coding[LOINCObservationCode] ^definition = "LOINC代碼；下列LOINC代碼已停用（deprecated），請依「LARS LOINC舊代碼對應新代碼」對應表改填新代碼：5187-0→106938-4；6556-5→78012-2；17969-7→630-4；48815-5→11483-5、16130-7、16131-5。"
 //* code.coding[LOINCObservationCode] from https://twcore.mohw.gov.tw/ig/twcore/ValueSet/loinc-observation-code (required)
 * code.coding[LOINCObservationCode] from LARSLOINCVS (required)
 * code.coding[LOINCObservationCode].system = "http://loinc.org"

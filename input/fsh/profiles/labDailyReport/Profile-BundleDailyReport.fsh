@@ -5,7 +5,11 @@ Title: "實驗室傳染病每日通報個案上傳(Bundle DailyReport LARS)"
 Description: "此實驗室傳染病每日通報個案上傳(Bundle DailyReport LARS)Profile說明本IG如何進一步定義臺灣核心-資料交換基本單位-訊息（TW Core Bundle Message）Profile，以呈現醫療院所上傳實驗室傳染病每日通報個案之資料。"
 * ^version = "0.0.1"
 
+
+* meta 1..1
 * meta.profile 1..1
+* meta.profile  ^short = "須依通報情境填寫對應之Bundle Profile canonical URL"
+* meta.profile = Canonical(BundleDailyReport)
 
 * identifier 1..1 MS
 * identifier ^short = "通報資料流水號，產生原則「西元年4碼+月+日+流水號(6碼)」共計14碼。"

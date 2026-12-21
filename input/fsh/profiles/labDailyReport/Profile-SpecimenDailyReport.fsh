@@ -5,7 +5,6 @@ Title:    "每日通報個案檢驗檢體(Specimen DailyReport LARS)"
 Description: "此每日通報個案檢驗檢體(Specimen DailyReport LARS)Profile說明本IG如何進一步定義臺灣核心-檢體（TW Core Specimen）Profile，以呈現檢驗報告之檢體資料"
 * ^version = "0.0.1"
 
-* meta.profile 1..1
 
 * receivedTime 1..1 MS
 * receivedTime ^short = "檢體收件日期時間，格式為YYYY-MM-DDThh:mm:ss+zz:zz。"

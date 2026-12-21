@@ -340,7 +340,7 @@ Usage: #example
 		<b>就醫資料</b>：<a href=\"Encounter-encounter-lars-daily-report-example.html\">Encounter/encounter-lars-daily-report-example</a>
 	</p>
 	<p>
-		<b>檢驗開立日期時間</b>：2018-02-01T11:00:00+08:00
+		<b>檢驗開立日期時間</b>：2018-01-23T15:15:00.000+08:00
 	</p>
 	<p>
 		<b>報告單位</b>：<a href=\"Organization-organization-lars-example.html\">Organization/organization-lars-example</a> \"台灣基督長老教會馬偕醫療財團法人馬偕紀念醫院\"
@@ -356,7 +356,7 @@ Usage: #example
 * code = http://loinc.org#11502-2 "Laboratory report"
 * subject = Reference(patient-lars-example)
 * encounter = Reference(encounter-lars-daily-report-example)
-* extension[InspectionCreateTime].valueDateTime = "2018-01-23T15:15:00+08:00"
+* extension[InspectionCreateTime].valueDateTime = "2018-01-23T15:15:00.000+08:00"
 //* issued = "2018-02-01T11:00:00.000+08:00"
 * performer = Reference(organization-lars-example)
 * specimen = Reference(specimen-lars-example)
@@ -486,10 +486,10 @@ Usage: #example
 		<b>無健保批價碼</b>：999999(除SARS-CoV-2之其他病原體無健保批價碼或自費) <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-code-values.html\">CDC-LARS系統代碼</a>#999999) </span>
 	</p>
 </div>"
-* extension[loinc].extension[loincComponent].valueCoding = LARSLOINCComponentCS#Salmsp002 "Salmonella sp Ab"
-* extension[loinc].extension[loincTime].valueString = "Pt"
-* extension[loinc].extension[loincMeasure].valueCoding = LARSLOINCPropertyCS#P21 "Titr"
-* extension[loinc].extension[loincScale].valueCoding = LARSLOINCScaleCS#S01 "Qn"
+* extension[loinc].extension[loincComponent].valueCoding = $LOINC#LP39682-7 "Salmonella sp Ab"
+* extension[loinc].extension[loincTime].valueCoding = $LOINC#LP6960-1 "Pt"
+* extension[loinc].extension[loincMeasure].valueCoding = $LOINC#LP6881-9 "Titr"
+* extension[loinc].extension[loincScale].valueCoding = $LOINC#LP7753-9 "Qn"
 * identifier.value = "123456790"
 * status = #final
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
@@ -525,13 +525,13 @@ Usage: #example
 		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/1101100011
 	</p>
 	<p>
-		<b>訊息焦點</b>：<a href=\"DiagnosticReport-diagnosticreport-lars-daily-report-case4.html\">DiagnosticReport/diagnosticreport-lars-daily-report-case4</a> \"Laboratory report\"
+		<b>訊息焦點</b>：<a href=\"Condition-condition-lars-daily-report-example-1.html\">Condition/condition-lars-daily-report-example-1</a> \"沙門桿菌腸炎\"
 	</p>
 </div>"
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 * sender = Reference(organization-lars-example)
 * source.endpoint = "https://cdc.gov.tw/lars/source/1101100011"
-* focus = Reference(diagnosticreport-lars-daily-report-case4)
+* focus = Reference(condition-lars-daily-report-example-1)
 
 Instance: bundle-lars-daily-report-example
 InstanceOf: BundleDailyReport

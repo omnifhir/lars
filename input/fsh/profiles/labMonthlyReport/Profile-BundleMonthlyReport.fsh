@@ -5,7 +5,10 @@ Title: "實驗室傳染病每日總收件數上傳(Bundle MonthlyReport LARS)"
 Description: "此實驗室傳染病每日總收件數上傳(Bundle MonthlyReport LARS)Profile說明本IG如何進一步定義臺灣核心-資料交換基本單位-訊息（TW Core Bundle Message）Profile，以呈現醫療院所上傳實驗室傳染病每日總收件數之資料。"
 * ^version = "0.0.1"
 
+* meta 1..1
 * meta.profile 1..1
+* meta.profile  ^short = "須依通報情境填寫對應之Bundle Profile canonical URL"
+* meta.profile = Canonical(BundleMonthlyReport)
 
 * type ^short = "【此欄位為FHIR必填欄位】"
 * type = #message

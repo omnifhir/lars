@@ -7,7 +7,6 @@ Description: "此每日總收件數檢驗檢查(Observation MonthlyReport LARS)P
 本Profile未繼承臺灣核心-臨床檢驗檢查(TW Core Observation Clinical Result)或臺灣核心-實驗室檢驗檢查(TW Core Observation Laboratory Result) Profile，係因上述TW Core Profile皆要求subject（病人）及category為必填，臺灣核心-實驗室檢驗檢查另要求effective[x]為必填；而每日總收件數為醫事機構依健保批價碼及檢體種類彙總之檢驗總件數，非屬單一病人之檢驗檢查結果，無法提供subject，故改以FHIR原生Observation Resource為基礎進行定義。"
 * ^version = "0.0.1"
 
-* meta.profile 1..1
 
 * status = #final
 * status ^short = "【此欄位為FHIR必填欄位】" 

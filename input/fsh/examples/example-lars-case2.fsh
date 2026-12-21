@@ -247,7 +247,7 @@ Usage: #example
 		<b>LOINC檢驗時間屬性</b>：Pt
 	</p>
 	<p>
-		<b>LOINC測量單位屬性</b>：P20 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-loinc-property-values.html\">CDC-LARS系統-LOINC測量單位屬性(Property)</a>#P20) </span>
+		<b>LOINC測量單位屬性</b>：PrThr <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP217195-9) </span>
 	</p>
 	<p>
 		<b>LOINC檢驗單位屬性</b>：S02 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-loinc-scale-values.html\">CDC-LARS系統-LOINC檢驗單位屬性(Scale)</a>#S02) </span>
@@ -292,10 +292,10 @@ Usage: #example
 		<b>無健保批價碼</b>：SARS-CoV-2無健保批價碼或自費 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-code-values.html\">CDC-LARS系統代碼</a>#888888) </span>
 	</p>
 </div>"
-* extension[loinc].extension[loincComponent].valueCoding = LARSLOINCComponentCS#Corona028 "SARS-CoV-2 Ag"
-* extension[loinc].extension[loincTime].valueString = "Pt"
-* extension[loinc].extension[loincMeasure].valueCoding = LARSLOINCPropertyCS#P20 "Threshold"
-* extension[loinc].extension[loincScale].valueCoding = LARSLOINCScaleCS#S02 "Ord"
+* extension[loinc].extension[loincComponent].valueCoding = $LOINC#LP418019-8 "SARS coronavirus 2 Ag"
+* extension[loinc].extension[loincTime].valueCoding = $LOINC#LP6960-1 "Pt"
+* extension[loinc].extension[loincMeasure].valueCoding = $LOINC#LP217195-9 "PrThr"
+* extension[loinc].extension[loincScale].valueCoding = $LOINC#LP7751-3 "Ord"
 * identifier.value = "EE2200120002"
 * status = #final
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
@@ -330,13 +330,13 @@ Usage: #example
 		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/1101010012
 	</p>
 	<p>
-		<b>訊息焦點</b>：<a href=\"DiagnosticReport-diagnosticreport-lars-case2.html\">DiagnosticReport/diagnosticreport-lars-case2</a> \"Laboratory report\"
+		<b>訊息焦點</b>：<a href=\"Condition-condition-lars-case2.html\">Condition/condition-lars-case2</a> \"XXXX\"
 	</p>
 </div>"
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 * sender = Reference(organization-lars-case2)
 * source.endpoint = "https://cdc.gov.tw/lars/source/1101010012"
-* focus = Reference(diagnosticreport-lars-case2)
+* focus = Reference(condition-lars-case2)
 
 Instance: bundle-lars-case2
 InstanceOf: BundleDailyReport

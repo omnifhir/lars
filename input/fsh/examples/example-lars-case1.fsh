@@ -310,13 +310,13 @@ Usage: #example
 		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/0131060029
 	</p>
 	<p>
-		<b>訊息焦點</b>：<a href=\"DiagnosticReport-diagnosticreport-lars-case1.html\">DiagnosticReport/diagnosticreport-lars-case1</a> \"Laboratory report\"
+		<b>訊息焦點</b>：<a href=\"Condition-condition-lars-case1.html\">Condition/condition-lars-case1</a> \"其他乾癬\"
 	</p>
 </div>"
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 * sender = Reference(organization-lars-case1)
 * source.endpoint = "https://cdc.gov.tw/lars/source/0131060029"
-* focus = Reference(diagnosticreport-lars-case1)
+* focus = Reference(condition-lars-case1)
 
 Instance: bundle-lars-case1
 InstanceOf: BundleDailyReport
