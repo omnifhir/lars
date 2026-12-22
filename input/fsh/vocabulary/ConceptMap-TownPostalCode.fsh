@@ -7,7 +7,7 @@ Description: "臺灣衛生福利部疾管署LARS系統鄉鎮市區代碼對應 T
 Usage: #definition
 * url = "https://cdc.gov.tw/lars/ConceptMap/lars-town-postal-code"
 * status = #active
-* version = "0.0.1"
+* version = "1.0.0"
 * name = "LARSTownPostalCode"
 * title = "LARS鄉鎮市區代碼對應中華郵政3碼"
 * experimental = false

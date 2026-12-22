@@ -7,7 +7,7 @@ Description: "臺灣衛生福利部疾管署LARS系統就醫類型代碼對應 H
 Usage: #definition
 * url = "https://cdc.gov.tw/lars/ConceptMap/lars-encounter-type"
 * status = #active
-* version = "0.0.1"
+* version = "1.0.0"
 * name = "LARSEncounterType"
 * title = "LARS就醫類型代碼對應 HL7 ActCode"
 * experimental = false

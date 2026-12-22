@@ -23,8 +23,8 @@ Description: """此每日通報個案檢驗檢查紀錄(LOINC)(Observation Daily
 * code.coding ^slicing.rules = #closed
 * code.coding contains
     LOINCObservationCode 1..1 MS
-* code.coding[LOINCObservationCode] ^short = "LOINC代碼；下列LOINC代碼已停用（deprecated），請依「LARS LOINC舊代碼對應新代碼」對應表改填新代碼：5187-0→106938-4；6556-5→78012-2；17969-7→630-4；48815-5→11483-5、16130-7、16131-5。"
-* code.coding[LOINCObservationCode] ^definition = "LOINC代碼；下列LOINC代碼已停用（deprecated），請依「LARS LOINC舊代碼對應新代碼」對應表改填新代碼：5187-0→106938-4；6556-5→78012-2；17969-7→630-4；48815-5→11483-5、16130-7、16131-5。"
+* code.coding[LOINCObservationCode] ^short = "LOINC代碼；部分LOINC代碼已停用（deprecated），請依「LARS LOINC舊代碼對應新代碼」對應表改填新代碼。"
+* code.coding[LOINCObservationCode] ^definition = "LOINC代碼；部分LOINC代碼已停用（deprecated），請依「LARS LOINC舊代碼對應新代碼」對應表改填新代碼。"
 //* code.coding[LOINCObservationCode] from https://twcore.mohw.gov.tw/ig/twcore/ValueSet/loinc-observation-code (required)
 * code.coding[LOINCObservationCode] from LARSLOINCVS (required)
 * code.coding[LOINCObservationCode].system = "http://loinc.org"

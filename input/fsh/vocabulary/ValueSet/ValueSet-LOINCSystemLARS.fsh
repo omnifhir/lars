@@ -3,7 +3,7 @@ Id: loinc-lars-system-values
 Title: "LOINC System + CDC-LARS系統-檢體種類值集"
 Description: "「LOINC System + CDC-LARS系統-檢體種類」值集，依「LARS檢體種類代碼對應LOINC System」對應表建立：已對應者使用LOINC代碼，LOINC無可對應者繼續使用LARS原始代碼，另納入未列於對應表之LOINC代碼；資料所屬單位：衛生福利部疾病管制署。"
 
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 * ^experimental = false
 
 * $LOINC#LP6994-0 "Abscess"

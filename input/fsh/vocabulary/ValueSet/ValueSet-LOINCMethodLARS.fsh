@@ -3,7 +3,7 @@ Id: loinc-lars-method-values
 Title: "LOINC Method + CDC-LARS系統-檢驗方法值集"
 Description: "「LOINC Method + CDC-LARS系統-檢驗方法」值集，依「LARS檢驗方法代碼對應LOINC Method」對應表建立：已對應者使用LOINC代碼，LOINC無可對應者繼續使用LARS原始代碼，另納入未列於對應表之LOINC代碼；資料所屬單位：衛生福利部疾病管制署。"
 
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 * ^experimental = false
 
 * LARSLabMethodCS#M999 "[Method not specified]"
@@ -19,7 +19,7 @@ Description: "「LOINC Method + CDC-LARS系統-檢驗方法」值集，依「LAR
 * $LOINC#LP6151-7 "Biopsy culture"
 * $LOINC#LP6176-4 "Comp fix"
 * $LOINC#LP6209-3 "Culture"
-* $LOINC#LP6241-6 "EIA"
+//* $LOINC#LP6241-6 "EIA" //舊版已停用(deprecated)
 * $LOINC#LP6301-8 "Gram stain"
 * $LOINC#LP6323-2 "IF"
 * $LOINC#LP6341-4 "India ink preparation"

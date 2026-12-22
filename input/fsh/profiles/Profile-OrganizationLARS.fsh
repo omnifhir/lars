@@ -7,5 +7,5 @@ Description: "此醫事機構(Organization LARS)Profile 說明本IG如何進一�
 
 
 * identifier 1..1 MS
-* identifier ^short = "醫事機構代碼"
+* identifier ^short = "醫事機構代碼。"
 * identifier.value 1..1

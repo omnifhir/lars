@@ -7,7 +7,7 @@ Description: "臺灣衛生福利部疾管署LARS系統LOINC測量單位屬性代
 Usage: #definition
 * url = "https://cdc.gov.tw/lars/ConceptMap/lars-loinc-property"
 * status = #active
-* version = "0.0.1"
+* version = "1.0.0"
 * name = "LARSLOINCProperty"
 * title = "LARS測量單位屬性代碼對應LOINC Property"
 * experimental = false

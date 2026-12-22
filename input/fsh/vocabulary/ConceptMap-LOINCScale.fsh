@@ -7,7 +7,7 @@ Description: "臺灣衛生福利部疾管署LARS系統LOINC檢驗單位屬性代
 Usage: #definition
 * url = "https://cdc.gov.tw/lars/ConceptMap/lars-loinc-scale"
 * status = #active
-* version = "0.0.1"
+* version = "1.0.0"
 * name = "LARSLOINCScale"
 * title = "LARS檢驗單位屬性代碼對應LOINC Scale"
 * experimental = false

@@ -3,7 +3,7 @@ Id: lars-residence-values
 Title: "臺灣中華郵政3碼郵遞區號 + CDC-LARS系統-鄉鎮市區"
 Description: "「臺灣中華郵政3碼郵遞區號 + CDC-LARS系統-鄉鎮市區」值集；資料所屬單位：衛生福利部疾病管制署。"
 
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 * ^experimental = false
 
 * include codes from system https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/postal-code3-tw

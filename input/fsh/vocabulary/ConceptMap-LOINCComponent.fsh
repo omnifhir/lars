@@ -7,7 +7,7 @@ Description: "臺灣衛生福利部疾管署LARS系統檢驗項目代碼對應LO
 Usage: #definition
 * url = "https://cdc.gov.tw/lars/ConceptMap/lars-loinc-component"
 * status = #active
-* version = "0.0.1"
+* version = "1.0.0"
 * name = "LARSLOINCComponent"
 * title = "LARS檢驗項目代碼對應LOINC Component"
 * experimental = false

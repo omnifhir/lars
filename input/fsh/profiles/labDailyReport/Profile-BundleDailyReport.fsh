@@ -12,7 +12,7 @@ Description: "此實驗室傳染病每日通報個案上傳(Bundle DailyReport L
 * meta.profile = Canonical(BundleDailyReport)
 
 * identifier 1..1 MS
-* identifier ^short = "通報資料流水號，產生原則「西元年4碼+月+日+流水號(6碼)」共計14碼。"
+* identifier ^short = "通報資料流水號，產生原則「西元年4碼+月+日+流水號(6碼)」共計14碼。通報個案資料如需更新，請以相同 通報資料流水號(HS_NO)+醫事機構代碼(HOSPITAL)為KEY重送資料即可更新。"
 * identifier ^example.label = "通報資料流水號"
 * identifier ^comment = "2013年8月1日編號第1號之資料表示為：20130801000001"
 * identifier ^example.valueIdentifier.value = "20130801000001"

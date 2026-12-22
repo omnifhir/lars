@@ -29,3 +29,9 @@
 
 # 值集展開內容過大，頁面僅顯示部分代碼的資訊提示。
 %The value set expansion is too large, and only a subset has been displayed%
+
+# 目前 LOINC 官方 Terminology Server 僅提供 2.69 至 2.83 版本的查詢服務，導致 Validator 無法取得指定版本進行代碼驗證
+%comes from the system http://loinc.org version 2.51 which could not be found, so it's not known whether it's valid in the value set%
+
+# LOINC 目標代碼已納入值集並另行檢查；隱藏 Validator 因效能考量略過 ConceptMap 目標代碼驗證的提示。已停用（DEPRECATED / inactive）代碼的警告仍保留，不在本規則忽略範圍內。
+%Target Code System http://loinc.org is only supported on the terminology server, so the target codes are not validated for performance reasons%

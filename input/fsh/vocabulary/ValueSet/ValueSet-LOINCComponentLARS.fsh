@@ -3,7 +3,7 @@ Id: loinc-lars-component-values
 Title: "LOINC Component + CDC-LARS系統-檢驗項目值集"
 Description: "「LOINC Component + CDC-LARS系統-檢驗項目」值集，依「LARS檢驗項目代碼對應LOINC Component」對應表建立：已對應者使用LOINC代碼，LOINC無可對應者繼續使用LARS原始代碼，另納入未列於對應表之LOINC代碼；資料所屬單位：衛生福利部疾病管制署。"
 
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 * ^experimental = false
 
 * $LOINC#LP39682-7 "Salmonella sp Ab"
