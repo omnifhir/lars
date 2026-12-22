@@ -4,6 +4,10 @@ Title: "實驗室資料自動通報之每日通報個案(labDailyReport)之資�
 Description: "實驗室資料自動通報之每日通報個案(labDailyReport)之資料模型"
 * ^version = "0.1.0"
 
+* id 1..1 string "HS_NO+HOSPITAL" "HS_NO+HOSPITAL"
+* id ^example.label = "HS_NO+HOSPITAL"
+* id ^example.valueString = "通報個案資料如需更新，請以相同 HS_NO+HOSPITAL 為 KEY 重送資料即可更新。"
+
 * hsNo 1..1 string "通報資料流水號" "通報資料流水號（由醫院端產生），代碼產生原則「西元年4碼+月+日+流水號(6碼)」共計14碼。"
 * hsNo ^example.label = "通報資料流水號"
 * hsNo ^example.valueString = "20130801000001"
@@ -160,6 +164,7 @@ Id: LARSDailyReportBundle
 Title: "Mapping to LARS Bundle"
 Source: RlabDailyReportModel
 Target: "http://cdc.gov.tw/lars/StructureDefinition/bundle-lars-daily-report"
+* id -> "Bundle.id"
 * hsNo -> "Bundle.identifier"
 * transferTime -> "Bundle.timestamp"
 
