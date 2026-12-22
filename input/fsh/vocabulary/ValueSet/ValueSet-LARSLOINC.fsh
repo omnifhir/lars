@@ -202,7 +202,7 @@ Description: "「CDC-LARS系統-LOINC代碼表」值集；資料所屬單位：�
 * $LOINC#48646-4
 * $LOINC#48727-2
 * $LOINC#48784-3
-* $LOINC#48815-5
+//* $LOINC#48815-5 deprecated
 * $LOINC#49117-5
 * $LOINC#49339-5
 * $LOINC#49382-5
