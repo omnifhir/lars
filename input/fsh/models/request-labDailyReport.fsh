@@ -163,7 +163,7 @@ Mapping: LARSDailyReportBundle
 Id: LARSDailyReportBundle
 Title: "Mapping to LARS Bundle"
 Source: RlabDailyReportModel
-Target: "http://cdc.gov.tw/lars/StructureDefinition/bundle-lars-daily-report"
+Target: "https://cdc.gov.tw/lars/StructureDefinition/bundle-lars-daily-report"
 * id -> "Bundle.id"
 * hsNo -> "Bundle.identifier"
 * transferTime -> "Bundle.timestamp"
