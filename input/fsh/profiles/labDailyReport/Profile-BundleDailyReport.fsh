@@ -19,6 +19,8 @@ Description: "此實驗室傳染病每日通報個案上傳(Bundle DailyReport L
 * identifier ^comment = "2013年8月1日編號第1號之資料表示為：20130801000001"
 * identifier ^example.valueIdentifier.value = "20130801000001"
 
+* timestamp ^short = "通報資料傳輸時間"
+
 * type ^short = "【此欄位為FHIR必填欄位】"
 * type = #message
 * type MS
