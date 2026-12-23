@@ -8,7 +8,7 @@ Usage: #definition
 * status = #active
 * experimental = false
 * publisher = "衛福部疾病管制署"
-* date = "2026-11-16"
+* date = "2026-12-23"
 * kind = #requirements
 * fhirVersion = #4.0.1
 * format[0] = #application/fhir+json
