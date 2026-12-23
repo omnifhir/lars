@@ -5,6 +5,8 @@ Title: "實驗室傳染病每日通報個案上傳(Bundle DailyReport LARS)"
 Description: "此實驗室傳染病每日通報個案上傳(Bundle DailyReport LARS)Profile說明本IG如何進一步定義臺灣核心-資料交換基本單位-訊息（TW Core Bundle Message）Profile，以呈現醫療院所上傳實驗室傳染病每日通報個案之資料。"
 * ^version = "0.0.1"
 
+* id ^short = "通報個案資料如需更新，請以相同 HS_NO+HOSPITAL 為 KEY 重送資料即可更新。"
+* id MS
 
 * meta 1..1
 * meta.profile 1..1

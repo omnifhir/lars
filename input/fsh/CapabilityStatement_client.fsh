@@ -36,7 +36,7 @@ Usage: #definition
         </div>
         <div class=\"panel-body\">
             <div>
-                <p>實驗室傳染病自動通報系統-用戶端必須(SHALL)支援新增一個或多個實驗室傳染病自動通報系統Profile(s)；不應該(SHOULD NOT)支援查詢、更新及刪除。</p>
+                <p>實驗室傳染病自動通報系統-用戶端必須(SHALL)支援新增或更新一個或多個實驗室傳染病自動通報系統Profile(s)；不應該(SHOULD NOT)支援查詢及刪除。</p>
                 <p>安全性：<br/>
                     (1)有關要求和建議，請參閱<a href=\"security.html\">安全性</a>。</p>
             </div>
@@ -65,7 +65,7 @@ Usage: #definition
                         &#160;&#160;<a href=\"StructureDefinition-bundle-lars-monthly-report.html\">實驗室傳染病每日總收件數上傳(Bundle MonthlyReport LARS)</a></td>
                     <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
-                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
                 </tr>
                 <tr>
@@ -75,7 +75,7 @@ Usage: #definition
                         &#160;&#160;<a href=\"StructureDefinition-messageheader-lars-monthly-report.html\">每日總收件數檢驗通報訊息(MessageHeader MonthlyReport LARS)</a></td>
                     <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
-                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
                 </tr>
                 <tr>
@@ -83,7 +83,7 @@ Usage: #definition
                     <td><a href=\"StructureDefinition-organization-lars.html\">醫事機構(Organization LARS)</a></td>
                     <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
-                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
                 </tr>
                 <tr>
@@ -91,7 +91,7 @@ Usage: #definition
                     <td><a href=\"StructureDefinition-patient-lars-daily-report.html\">每日通報個案基本資料(Patient DailyReport LARS)</a></td>
                     <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
-                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
                 </tr>
                 <tr>
@@ -99,7 +99,7 @@ Usage: #definition
                     <td><a href=\"StructureDefinition-encounter-lars-daily-report.html\">每日通報個案就醫資料(Encounter DailyReport LARS)</a></td>
                     <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
-                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
                 </tr>
                 <tr>
@@ -107,7 +107,7 @@ Usage: #definition
                     <td><a href=\"StructureDefinition-condition-lars-daily-report.html\">每日通報個案檢驗疾病(Condition DailyReport LARS)</a></td>
                     <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
-                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
                 </tr>
                 <tr>
@@ -115,7 +115,7 @@ Usage: #definition
                     <td><a href=\"StructureDefinition-diagnosticreport-lars-daily-report.html\">每日通報個案檢驗報告(DiagnosticReport DailyReport LARS)</a></td>
                     <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
-                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
                 </tr>
                 <tr>
@@ -126,7 +126,7 @@ Usage: #definition
                         &#160;&#160;<a href=\"StructureDefinition-observation-lars-monthly-report.html\">每日總收件數檢驗檢查(Observation MonthlyReport LARS)</a></td>
                     <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
-                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
                 </tr>
                 <tr>
@@ -136,7 +136,7 @@ Usage: #definition
                         &#160;&#160;<a href=\"StructureDefinition-specimen-lars-monthly-report.html\">每日總收件數檢驗檢體(Specimen MonthlyReport LARS)</a></td>
                     <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
-                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\">y</td>
                     <td class=\"text-center\"></td>
                 </tr>
             </tbody>
@@ -155,8 +155,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
-                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>update</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>。</li>
+                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -183,8 +183,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
-                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>update</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>。</li>
+                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -211,8 +211,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
-                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>update</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>。</li>
+                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -238,8 +238,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
-                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>update</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>。</li>
+                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -265,8 +265,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
-                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>update</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>。</li>
+                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -292,8 +292,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
-                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>update</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>。</li>
+                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -319,8 +319,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
-                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>update</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>。</li>
+                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -346,8 +346,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
-                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>update</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>。</li>
+                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -375,8 +375,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
-                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>update</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>。</li>
+                            <li><strong>不應該（SHOULD NOT）</strong>支援 <code>search-type</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -394,7 +394,7 @@ Usage: #definition
 </div>"
 
 * rest.mode = #client
-* rest.documentation = "實驗室傳染病自動通報系統-用戶端必須(SHALL)支援新增一個或多個實驗室傳染病自動通報系統Profile(s)；不應該(SHOULD NOT)支援查詢、更新及刪除。"
+* rest.documentation = "實驗室傳染病自動通報系統-用戶端必須(SHALL)支援新增或更新一個或多個實驗室傳染病自動通報系統Profile(s)；不應該(SHOULD NOT)支援查詢及刪除。"
 
 * rest.resource[+].type = #Bundle
 * rest.resource[=].supportedProfile[0] = "https://cdc.gov.tw/lars/StructureDefinition/bundle-lars-daily-report"
@@ -409,7 +409,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[+].code = #delete
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -428,7 +428,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[+].code = #delete
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -446,7 +446,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[+].code = #delete
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -464,7 +464,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[+].code = #delete
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -482,7 +482,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[+].code = #delete
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -500,7 +500,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[+].code = #delete
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -518,7 +518,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[+].code = #delete
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -538,7 +538,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[+].code = #delete
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -557,7 +557,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[+].code = #delete
 * rest.resource[=].interaction[=].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
