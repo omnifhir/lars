@@ -1,19 +1,19 @@
 Instance: lars-loinc-map-to
 InstanceOf: ConceptMap
-Title: "LARS LOINC2.51版代碼對應2.83版代碼"
-Description: "臺灣衛生福利部疾管署LARS系統使用之LOINC 2.51版代碼對應至2.83版代碼；代碼未變更者保留原碼，已停用代碼依既有對應轉換；資料所屬單位：臺灣衛生福利部疾管署。"
+Title: "LARS LOINC2.50版代碼對應2.83版代碼"
+Description: "臺灣衛生福利部疾管署LARS系統使用之LOINC 2.50版代碼對應至2.83版代碼；代碼未變更者保留原碼，已停用代碼依既有對應轉換；資料所屬單位：臺灣衛生福利部疾管署。"
 Usage: #definition
 * url = "https://cdc.gov.tw/lars/ConceptMap/lars-loinc-map-to"
 * status = #active
 * version = "1.0.0"
 * name = "LARSLOINCMapTo"
-* title = "LARS LOINC2.51版代碼對應2.83版代碼"
+* title = "LARS LOINC2.50版代碼對應2.83版代碼"
 * experimental = false
 * sourceUri = "http://loinc.org/vs"
 * targetUri = "http://loinc.org/vs"
 
 * group[0].source = "http://loinc.org"
-* group[0].sourceVersion = "2.51"
+* group[0].sourceVersion = "2.50"
 * group[0].target = "http://loinc.org"
 * group[0].targetVersion = "2.83"
 
