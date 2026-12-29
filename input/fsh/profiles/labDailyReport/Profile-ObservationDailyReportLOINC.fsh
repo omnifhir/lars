@@ -10,7 +10,7 @@ Description: """此每日通報個案檢驗檢查紀錄(LOINC)(Observation Daily
 
 - **無合適的LOINC代碼**：使用[每日通報個案檢驗檢查Code=99999(Observation DailyReport LARS)](StructureDefinition-observation-lars-daily-report.html)，`Observation.code` 固定填 `99999`（無LOINC code可對應使用）
 """
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 
 
 * identifier ^short = "檢驗序號，醫院內部唯一的檢驗代碼。"
@@ -23,7 +23,7 @@ Description: """此每日通報個案檢驗檢查紀錄(LOINC)(Observation Daily
 * code.coding ^slicing.rules = #closed
 * code.coding contains
     LOINCObservationCode 1..1 MS
-* code.coding[LOINCObservationCode] ^short = "LOINC代碼；部分LOINC代碼已停用（deprecated），請依「LARS LOINC舊代碼對應新代碼」對應表改填新代碼。"
+* code.coding[LOINCObservationCode] ^short = "檢驗項目，填入LOINC代碼；部分LOINC代碼已停用（deprecated），請依「LARS LOINC舊代碼對應新代碼」對應表改填新代碼。"
 * code.coding[LOINCObservationCode] ^definition = "LOINC代碼；部分LOINC代碼已停用（deprecated），請依「LARS LOINC舊代碼對應新代碼」對應表改填新代碼。"
 //* code.coding[LOINCObservationCode] from https://twcore.mohw.gov.tw/ig/twcore/ValueSet/loinc-observation-code (required)
 * code.coding[LOINCObservationCode] from LARSLOINCVS (required)
@@ -41,6 +41,7 @@ Description: """此每日通報個案檢驗檢查紀錄(LOINC)(Observation Daily
 
 
 * value[x] 1..1 MS
+* value[x] ^short = "檢驗結果，檢驗報告的原始數值或文字"
 * value[x] only Quantity or string
 
 * valueQuantity.value 1..1 MS
@@ -50,7 +51,7 @@ Description: """此每日通報個案檢驗檢查紀錄(LOINC)(Observation Daily
 * valueQuantity.unit ^short = "測量單位，例：CPM、titer、mIU/mL"
 
 * valueString MS
-* valueString ^short = "檢驗結果，填入文字描述；使用本型別時，來源測量單位預設為99（無測量單位）"
+* valueString ^short = "檢驗結果，填入檢驗報告的原始文字描述；使用本型別時，來源測量單位預設為99（無測量單位）"
 
 * interpretation 1..1 MS
 * interpretation ^short = "判讀後的檢驗結果，經過與檢驗參考值比對後的檢驗結果；POS:陽性 | NEG:陰性。"

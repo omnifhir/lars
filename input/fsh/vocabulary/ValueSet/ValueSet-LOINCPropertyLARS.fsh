@@ -1,7 +1,7 @@
 ValueSet: LOINCPropertyLARSVS
 Id: loinc-lars-property-values
-Title: "LOINC Property + CDC-LARS系統-LOINC測量單位屬性值集"
-Description: "「LOINC Property + CDC-LARS系統-LOINC測量單位屬性」值集，依「LARS測量單位屬性代碼對應LOINC Property」對應表建立：已對應者使用LOINC代碼，LOINC無可對應者繼續使用LARS原始代碼，另納入未列於對應表之LOINC代碼；資料所屬單位：衛生福利部疾病管制署。"
+Title: "LARS系統 LOINC Property"
+Description: "「LARS系統 LOINC Property」值集，係依據「LARS測量單位屬性代碼對應LOINC Property」對應表建立。填寫時請優先使用LOINC代碼；若無適用之LOINC代碼，再使用本值集所列之LARS代碼。每月定期檢視本值集之代碼範圍，並依據 LOINC 官方版本發布及代碼異動情形，評估是否進行更新。資料所屬單位：衛生福利部疾病管制署。"
 
 * ^version = "1.0.0"
 * ^experimental = false
@@ -18,3 +18,4 @@ Description: "「LOINC Property + CDC-LARS系統-LOINC測量單位屬性」值�
 
 // 以下LOINC代碼未列於對應表（無對應之LARS代碼），直接納入本值集
 * $LOINC#LP188772-0 "ThreshNum"
+

@@ -33,7 +33,6 @@
  
 - **無合適的LOINC代碼**：使用[每日通報個案檢驗檢查Code=99999(Observation DailyReport LARS)](StructureDefinition-observation-lars-daily-report.html)，`Observation.code` 固定填 `99999`（無LOINC code可對應使用）
 
-
 #### Organization
 
 - [醫事機構(Organization LARS)](StructureDefinition-organization-lars.html)

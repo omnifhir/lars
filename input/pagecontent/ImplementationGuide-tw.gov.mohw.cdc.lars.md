@@ -2,7 +2,7 @@
     <tbody>
     <tr>
       <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://cdc.gov.tw/lars/ImplementationGuide/tw.gov.mohw.cdc.lars<button title="" class="btn-copy" data-clipboard-text="https://cdc.gov.tw/lars/ImplementationGuide/tw.gov.mohw.cdc.lars" data-original-title="複製URL"></button></span></td>
-      <td><i>Version</i>:<span class="copy-text">1.1.0<button title="" class="btn-copy" data-clipboard-text="https://cdc.gov.tw/lars/ImplementationGuide/tw.gov.mohw.cdc.lars|1.1.0" data-original-title="複製含版本資訊的URL"></button></span></td>
+      <td><i>Version</i>:<span class="copy-text">1.0.0<button title="" class="btn-copy" data-clipboard-text="https://cdc.gov.tw/lars/ImplementationGuide/tw.gov.mohw.cdc.lars|1.0.0" data-original-title="複製含版本資訊的URL"></button></span></td>
     </tr>
     <tr>
       <td colspan="4"><i>NPM package name</i>: tw.gov.mohw.cdc.lars</td>

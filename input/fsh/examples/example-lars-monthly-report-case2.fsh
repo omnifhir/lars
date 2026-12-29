@@ -27,14 +27,14 @@ InstanceOf: SpecimenMonthlyReport
 Title: "每日總收件數檢體-範例二"
 Description: "2026年11月12日每日總收件數之檢體種類；為彙總資料，無單一個案。"
 Usage: #example
-* type = LARSSpecimenTypeCS#T067 "Nph"
+* type = http://loinc.org#LP30875-6 "Nph"
 * receivedTime = "2026-11-12T00:00:00+08:00"
 
 
 Instance: observation-lars-monthly-report-case2
 InstanceOf: ObservationMonthlyReport
 Title: "每日總收件數檢驗檢查-範例二"
-Description: "模擬2026年11月12日SARS-CoV-2 無健保批價碼或自費、檢體代碼T067之總收件數35件。"
+Description: "模擬2026年11月12日SARS-CoV-2 無健保批價碼或自費、檢體代碼LP30875-6之總收件數35件。"
 Usage: #example
 * status = #final
 * code.coding[LARSNoNHICode] = LARSCodeCS#888888 "SARS-CoV-2無健保批價碼或自費"

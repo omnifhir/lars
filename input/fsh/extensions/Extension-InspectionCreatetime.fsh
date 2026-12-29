@@ -3,7 +3,7 @@ Id: inspection-createtime-lars
 Title: "檢驗開立日期時間"
 Description: "用於檢驗報告的（DiagnosticReport）的檢驗開立日期時間。"
 * ^url = "https://cdc.gov.tw/lars/StructureDefinition/inspection-createtime-lars"
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 * ^status = #active
 * ^experimental = false
 * ^context.type = #element

@@ -3,7 +3,7 @@ Id: loinc-info-lars
 Title: "LOINC資訊"
 Description: "用於檢驗檢查（Observation）的LOINC資訊，包含LOINC代碼、檢驗時間屬性（Time）、測量單位屬性（Property）及檢驗單位屬性（Scale），供LARS系統轉換國際標準碼使用。"
 * ^url = "https://cdc.gov.tw/lars/StructureDefinition/loinc-info-lars"
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 * ^status = #active
 * ^experimental = false
 * ^context.type = #element

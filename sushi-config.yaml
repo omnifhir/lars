@@ -79,7 +79,7 @@ pages:
 parameters:
   default-version: false
   apply-version: false
-  pin-canonicals: pin-multiples
+#  pin-canonicals: pin-multiples
   no-expansions-files: true
 #
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮

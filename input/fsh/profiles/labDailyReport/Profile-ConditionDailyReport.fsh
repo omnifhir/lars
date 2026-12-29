@@ -3,7 +3,7 @@ Parent: TWCoreCondition
 Id: condition-lars-daily-report
 Title: "每日通報個案檢驗疾病(Condition DailyReport LARS)"
 Description: "此每日通報個案檢驗疾病(Condition DailyReport LARS)Profile說明本IG如何進一步定義臺灣核心-病情、問題或診斷(TW Core Condition) Profile，以呈現實驗室傳染病每日通報個案之檢驗疾病資料。"
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 
 
 * clinicalStatus = http://terminology.hl7.org/CodeSystem/condition-clinical#active "Active"

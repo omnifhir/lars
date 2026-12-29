@@ -2,11 +2,11 @@ Logical: RlabDailyReportModel
 Id: LabDailyReportModel
 Title: "實驗室資料自動通報之每日通報個案(labDailyReport)之資料模型"
 Description: "實驗室資料自動通報之每日通報個案(labDailyReport)之資料模型"
-* ^version = "0.1.0"
+* ^version = "1.0.0"
 
-* id 1..1 string "HS_NO+HOSPITAL" "HS_NO+HOSPITAL"
+* id 1..1 string "HS_NO+HOSPITAL" "通報資料流水號(HS_NO)+醫事機構代碼(HOSPITAL)。通報個案資料如需更新，請以相同 HS_NO+HOSPITAL 為 KEY 重送資料即可更新。"
 * id ^example.label = "HS_NO+HOSPITAL"
-* id ^example.valueString = "通報個案資料如需更新，請以相同 HS_NO+HOSPITAL 為 KEY 重送資料即可更新。"
+* id ^example.valueString = "201308010000011101100011"
 
 * hsNo 1..1 string "通報資料流水號" "通報資料流水號（由醫院端產生），代碼產生原則「西元年4碼+月+日+流水號(6碼)」共計14碼。"
 * hsNo ^example.label = "通報資料流水號"
@@ -31,7 +31,7 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 
 * idno 1..1 string "身分證字號、護照號碼、居留證號或暫用證號" "身分證字號、護照號碼、居留證號或暫用格式：(1) 本國新生兒(報告日期-出生日期 < 6個月)，請填入「AA+民國年月日+當天的流水碼(2碼)」。 (2) 本國人士請填入「BB+民國年月日+當天的流水碼(2碼)」。 (3) 外國人士請填入「CC+民國年月日+當天的流水碼(2碼)」。"
 * idno ^example.label = "身分證字號、護照號碼、居留證號或暫用證號"
-* idno ^example.valueString = "A123456789"
+* idno ^example.valueString = "A100000000"
 
 * sex 1..1 code "性別"
 * sex ^example.label = "性別"
@@ -105,11 +105,11 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 * nhiCode ^example.label = "健保批價碼"
 * nhiCode ^example.valueString = "06013C"
 
-* sampleType 1..1 code "檢體種類" "檢體種類"
+* sampleType 1..1 code "檢體種類" "檢體種類；轉換為FHIR時，請依「LARS檢體種類代碼對應LOINC System」對應表填入LOINC代碼。"
 * sampleType ^example.label = "檢體種類"
 * sampleType ^example.valueString = "T011"
 
-* inspectionMethod 1..1 code "檢驗方法" "檢驗方法"
+* inspectionMethod 1..1 code "檢驗方法" "檢驗方法；轉換為FHIR時，請依「LARS檢驗方法代碼對應LOINC Method」對應表填入LOINC代碼。"
 * inspectionMethod ^example.label = "檢驗方法"
 * inspectionMethod ^example.valueString = "M049"
 
@@ -121,7 +121,7 @@ Description: "實驗室資料自動通報之每日通報個案(labDailyReport)�
 * inspectionReporttime ^example.label = "檢驗報告日期時間"
 * inspectionReporttime ^example.valueString = "201308011000"
 
-* inspectionResult[x] 1..1 	decimal or string "檢驗結果" "檢驗結果，文字描述。"
+* inspectionResult[x] 1..1 	decimal or string "檢驗結果" "檢驗結果，填寫檢驗報告的原始數值或文字描述。"
 * inspectionResult[x] ^example.label = "檢驗結果"
 * inspectionResult[x] ^example.valueString = "1ppm"
 
@@ -198,6 +198,7 @@ Id: LARSDailyReportEncounter
 Title: "Mapping to LARS Encounter"
 Source: RlabDailyReportModel
 Target: "https://cdc.gov.tw/lars/StructureDefinition/encounter-lars-daily-report"
+* idno -> "Encounter.subject"
 * diagnoseDay -> "Encounter.period.start"
 * medicalType -> "Encounter.class"
 
@@ -206,6 +207,7 @@ Id: LARSDailyReportCondition
 Title: "Mapping to LARS Condition"
 Source: RlabDailyReportModel
 Target: "https://cdc.gov.tw/lars/StructureDefinition/condition-lars-daily-report"
+* idno -> "Condition.subject"
 * diagnoseCode1 -> "Condition.code"
 * diagnoseCode2 -> "Condition.code"
 * diagnoseCode3 -> "Condition.code"
@@ -218,7 +220,7 @@ Id: LARSDailyReportDiagnosticReport
 Title: "Mapping to LARS DiagnosticReport"
 Source: RlabDailyReportModel
 Target: "https://cdc.gov.tw/lars/StructureDefinition/diagnosticreport-lars-daily-report"
-* inspectionCreatetime -> "DiagnosticReport.extension[inspectionCreatetime].valueDateTime"
+* inspectionCreatetime -> "DiagnosticReport.extension:InspectionCreateTime.valueDateTime"
 //* inspectionCreatetime -> "DiagnosticReport.issued"
 * hospital -> "DiagnosticReport.performer"
 * idno -> "DiagnosticReport.subject"
@@ -230,16 +232,17 @@ Id: LARSDailyReportObservation
 Title: "Mapping to LARS Observation"
 Source: RlabDailyReportModel
 Target: "https://cdc.gov.tw/lars/StructureDefinition/observation-lars-daily-report"
+* idno -> "Observation.subject"
 * inspectionSno -> "Observation.identifier"
 * loinc -> "Observation.code"
-* nhiCode -> "Observation.component:TWLaboratoryCategory.code"
+* nhiCode -> "Observation.component:LARSnhipayment.code"
 * inspectionMethod -> "Observation.method"
 * units -> "Observation.valueQuantity.unit"
 * inspectionReporttime -> "Observation.issued"
 * inspectionResult[x] -> "Observation.value[x]" "數值結果對應 valueQuantity.value；文字結果對應 valueString"
 //* inspectionResult[x] -> "Observation.valueQuantity.value" "檢驗結果為數值（decimal）時適用。"
 //* inspectionResult[x] -> "Observation.valueString" "檢驗結果為文字（string）時適用。"
-* inspectionResult1 -> "Observation.component.valueString"
+* inspectionResult1 -> "Observation.component:DrugResistanceResult.valueString"
 * inspectionRef -> "Observation.referenceRange"
 * interpretationResult -> "Observation.interpretation"
 * memo -> "Observation.note"
@@ -254,6 +257,7 @@ Id: LARSDailyReportSpecimen
 Title: "Mapping to LARS Specimen"
 Source: RlabDailyReportModel
 Target: "https://cdc.gov.tw/lars/StructureDefinition/specimen-lars-daily-report"
+* idno -> "Specimen.subject"
 * sampleReceivetime -> "Specimen.receivedTime"
 * sampleType -> "Specimen.type"
 

@@ -44,7 +44,7 @@ Usage: #example
 	</p>
 	<p>
 		<b>識別碼型別</b>：Medical record number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#MR) </span>
-		<b>病歷號</b>：22345678
+		<b>病歷號</b>：22345678(https://taipei.tzuchi.com.tw/fhir/identifier/patient-id)
 	</p>
 	<p>
 		<b>姓名(usual)</b>：範例二
@@ -78,7 +78,7 @@ Usage: #example
 * identifier[medicalRecord].type.coding.system = $v2-0203
 * identifier[medicalRecord].type.coding.code = #MR
 * identifier[medicalRecord].type.coding.display = "Medical record number"
-* identifier[medicalRecord].system = "http://terminology.hl7.org/CodeSystem/v2-0203"
+* identifier[medicalRecord].system = "https://taipei.tzuchi.com.tw/fhir/identifier/patient-id"
 * identifier[medicalRecord].value = "22345678"
 * name[usual].use = #usual
 * name[usual].text = "範例二"
@@ -172,7 +172,7 @@ Usage: #example
 		<b>檢驗檢體-範例二</b>
 	</h3>
 	<p>
-		<b>檢體種類</b>：T067 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-specimen-type-values.html\">CDC-LARS系統-檢體種類</a>#T067) </span>
+		<b>檢體種類</b>：Nph <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP30875-6) </span>
 	</p>
 	<p>
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-case2.html\">Patient/patient-lars-case2</a> \"範例二\"
@@ -181,7 +181,7 @@ Usage: #example
 		<b>收件日期</b>：2026-11-03 11:30:00+0800
 	</p>
 </div>"
-* type = LARSSpecimenTypeCS#T067 "Nph"
+* type = http://loinc.org#LP30875-6 "Nph"
 * subject = Reference(patient-lars-case2)
 * receivedTime = "2026-11-03T11:30:00+08:00"
 
@@ -211,7 +211,7 @@ Usage: #example
 		<b>檢驗開立日期時間</b>：2026-11-03T11:00:00+08:00
 	</p>
 	<p>
-		<b>報告單位</b>：<a href=\"Organization-organization-lars-case2.html\">Organization/organization-lars-case2</a> \"醫事機構-1101010012\"
+		<b>報告單位</b>：<a href=\"Organization-organization-lars-case2.html\">Organization/organization-lars-case2</a> \"醫事機構-1131050515\"
 	</p>
 	<p>
 		<b>檢體資料</b>：<a href=\"Specimen-specimen-lars-case2.html\">Specimen/specimen-lars-case2</a> \"檢驗檢體-案例二\"
@@ -241,16 +241,19 @@ Usage: #example
 		<b>每日通報個案檢驗檢查(無適用LOINC Code)-範例二</b>
 	</h3>
 	<p>
-		<b>LOINC檢驗項目名稱</b>：Corona028 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-loinc-Component-values.html\">CDC-LARS系統-檢驗項目</a>#Corona028) </span>
+		<b>檢驗項目名稱</b>：SARS coronavirus 2 Ag <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP418019-8) </span>
 	</p>
 	<p>
-		<b>LOINC檢驗時間屬性</b>：Pt
+		<b>判讀後的檢驗結果</b>：Negative <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\">ObservationInterpretation</a>#NEG) </span>
+	</p>
+	<p>
+		<b>LOINC檢驗時間屬性</b>：Pt <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP6960-1) </span>
 	</p>
 	<p>
 		<b>LOINC測量單位屬性</b>：PrThr <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP217195-9) </span>
 	</p>
 	<p>
-		<b>LOINC檢驗單位屬性</b>：S02 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-loinc-scale-values.html\">CDC-LARS系統-LOINC檢驗單位屬性(Scale)</a>#S02) </span>
+		<b>LOINC檢驗單位屬性</b>：Ord <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP7751-3) </span>
 	</p>
 	<p>
 		<b>檢驗序號</b>：EE2200120002
@@ -262,7 +265,7 @@ Usage: #example
 		<b>檢驗類別</b>：Laboratory <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/observation-category\">ObservationCategoryCodes</a>#laboratory) </span>
 	</p>
 	<p>
-		<b>檢驗項目</b>：無LOINC code可對應使用 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-code-values.html\">CDC-LARS系統代碼</a>#99999) </span>
+		<b>檢驗項目代碼(固定填99999)</b>：無LOINC code可對應使用 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-code-values.html\">CDC-LARS系統代碼</a>#99999) </span>
 	</p>
 	<p>
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-case2.html\">Patient/patient-lars-case2</a> \"範例二\"
@@ -271,13 +274,10 @@ Usage: #example
 		<b>檢驗報告日期時間</b>：2026-11-03 15:00:00+0800
 	</p>
 	<p>
-		<b>檢驗結果</b>：Negative
+		<b>檢驗結果(此範例為文字型資料)</b>：Negative
 	</p>
 	<p>
-		<b>結果判讀</b>：Negative <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\">ObservationInterpretation</a>#NEG) </span>
-	</p>
-	<p>
-		<b>檢驗方法</b>：M071 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-lab-method-values.html\">CDC-LARS系統-檢驗方法</a>#M071) </span>
+		<b>檢驗方法</b>：IA.rapid <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP217198-3) </span>
 	</p>
 	<p>
 		<b>參考值</b>：無參考值
@@ -304,7 +304,7 @@ Usage: #example
 * issued = "2026-11-03T15:00:00.000+08:00"
 * valueString = "Negative"
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#NEG "Negative"
-* method = LARSLabMethodCS#M071 "Immune diffusion"
+* method = http://loinc.org#LP217198-3 "IA.rapid"
 * referenceRange.text = "無參考值"
 * note[0].text = "無備註"
 * specimen = Reference(specimen-lars-case2)
@@ -324,19 +324,19 @@ Usage: #example
 		<b>訊息事件</b>：Laboratory report <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#11502-2) </span>
 	</p>
 	<p>
-		<b>發送單位</b>：<a href=\"Organization-organization-lars-case2.html\">Organization/organization-lars-case2</a> \"醫事機構-1101010012\"
+		<b>發送單位</b>：<a href=\"Organization-organization-lars-case2.html\">Organization/organization-lars-case2</a> \"醫事機構-1131050515\"
 	</p>
 	<p>
-		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/1101010012
+		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/1131050515
 	</p>
 	<p>
-		<b>訊息焦點</b>：<a href=\"Condition-condition-lars-case2.html\">Condition/condition-lars-case2</a> \"XXXX\"
+		<b>訊息焦點</b>：<a href=\"DiagnosticReport-diagnosticreport-lars-case2.html\">DiagnosticReport/diagnosticreport-lars-case2</a> \"每日通報個案檢驗報告-案例二\"
 	</p>
 </div>"
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 * sender = Reference(organization-lars-case2)
-* source.endpoint = "https://cdc.gov.tw/lars/source/1101010012"
-* focus = Reference(condition-lars-case2)
+* source.endpoint = "https://cdc.gov.tw/lars/source/1131050515"
+* focus = Reference(diagnosticreport-lars-case2)
 
 Instance: bundle-lars-case2
 InstanceOf: BundleDailyReport

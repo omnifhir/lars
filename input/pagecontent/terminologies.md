@@ -30,12 +30,12 @@
 - [CDC-LARS系統-檢體種類值集](ValueSet-lars-specimen-type-values.html)
 - [CDC-LARS系統-鄉鎮市區值集](ValueSet-lars-town-values.html)
 - [CDC-FHIR欄位必要之代碼值集](ValueSet-lars-fhir-need-code-values.html)
-- [LOINC Component + CDC-LARS系統-檢驗項目值集](ValueSet-loinc-lars-component-values.html)
-- [LOINC Method + CDC-LARS系統-檢驗方法值集](ValueSet-loinc-lars-method-values.html)
-- [LOINC System + CDC-LARS系統-檢體種類值集](ValueSet-loinc-lars-system-values.html)
-- [LOINC Property + CDC-LARS系統-LOINC測量單位屬性值集](ValueSet-loinc-lars-property-values.html)
-- [LOINC Scale + CDC-LARS系統-LOINC檢驗單位屬性值集](ValueSet-loinc-lars-scale-values.html)
-- [LOINC Timing + CDC-LARS系統-LOINC檢驗時間屬性值集](ValueSet-loinc-lars-timing-values.html)
+- [LARS系統 LOINC Component](ValueSet-loinc-lars-component-values.html)
+- [LARS系統 LOINC Method](ValueSet-loinc-lars-method-values.html)
+- [LARS系統 LOINC System](ValueSet-loinc-lars-system-values.html)
+- [LARS系統 LOINC Property](ValueSet-loinc-lars-property-values.html)
+- [LARS系統 LOINC Scale](ValueSet-loinc-lars-scale-values.html)
+- [LARS系統 LOINC Timing](ValueSet-loinc-lars-timing-values.html)
 
 ### 對應表(Concept Maps)
 

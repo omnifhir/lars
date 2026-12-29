@@ -6,19 +6,19 @@ Alias: $NHIPayment = https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/medical-ser
 
 Instance: organization-lars-case1
 InstanceOf: OrganizationLARS
-Title: "醫事機構-衛生福利部臺北醫院"
+Title: "醫事機構-衛生福利部屏東醫院"
 Description: "依據醫事機構(Organization LARS)Profile 呈現案例一之通報醫事機構資料。"
 Usage: #example
 * text.status = #generated
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
 	<h3>
-		<b>醫事機構-衛生福利部臺北醫院</b>
+		<b>醫事機構-衛生福利部屏東醫院</b>
 	</h3>
 	<p>
 		<b>識別碼型別</b>：Provider number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#PRN) </span>
 	</p>
 	<p>
-		<b>醫事機構代碼</b>：0131060029(https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/organization-identifier-tw)
+		<b>醫事機構代碼</b>：0143010011(https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/organization-identifier-tw)
 	</p>
 </div>"
 * identifier.use = #official
@@ -26,7 +26,7 @@ Usage: #example
 * identifier.type.coding.code = #PRN
 * identifier.type.coding.display = "Provider number"
 * identifier.system = "https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/organization-identifier-tw"
-* identifier.value = "0131060029"
+* identifier.value = "0143010011"
 
 Instance: patient-lars-case1
 InstanceOf: PatientDailyReport
@@ -44,7 +44,7 @@ Usage: #example
 	</p>
 	<p>
 		<b>識別碼型別</b>：Medical record number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#MR) </span>
-		<b>病歷號</b>：12345679
+		<b>病歷號</b>：12345679(https://www.pntn.mohw.gov.tw)
 	</p>
 	<p>
 		<b>姓名(usual)</b>：範例一
@@ -75,7 +75,7 @@ Usage: #example
 * identifier[medicalRecord].type.coding.system = $v2-0203
 * identifier[medicalRecord].type.coding.code = #MR
 * identifier[medicalRecord].type.coding.display = "Medical record number"
-* identifier[medicalRecord].system = "http://terminology.hl7.org/CodeSystem/v2-0203"
+* identifier[medicalRecord].system = "https://www.pntn.mohw.gov.tw"
 * identifier[medicalRecord].value = "12345679"
 * name[usual].use = #usual
 * name[usual].text = "範例一"
@@ -169,14 +169,14 @@ Usage: #example
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-case1.html\">Patient/patient-lars-case1</a> \"範例一\"
 	</p>
 	<p>
-		<b>檢體種類</b>：To be specified in another part of the message(T999)
+		<b>檢體種類</b>：XXX <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP7735-6) </span>
 	</p>
 	<p>
 		<b>收件日期</b>：2026-11-03 11:30:00+0800
 	</p>
 </div>"
 
-* type = LARSSpecimenTypeCS#T999 "To be specified in another part of the message"
+* type = http://loinc.org#LP7735-6 "XXX"
 * subject = Reference(patient-lars-case1)
 * receivedTime = "2026-11-03T11:30:00+08:00"
 
@@ -206,7 +206,7 @@ Usage: #example
 		<b>檢驗開立日期時間</b>：2026-11-03T11:00:00+08:00
 	</p>
 	<p>
-		<b>報告單位</b>：<a href=\"Organization-organization-lars-case1.html\">Organization/organization-lars-case1</a> \"醫事機構-0131060029\"
+		<b>報告單位</b>：<a href=\"Organization-organization-lars-case1.html\">Organization/organization-lars-case1</a> \"醫事機構-0143010011\"
 	</p>
 	<p>
 		<b>檢體資料</b>：<a href=\"Specimen-specimen-lars-case1.html\">Specimen/specimen-lars-case1</a> \"檢驗檢體-案例一\"
@@ -236,6 +236,12 @@ Usage: #example
 		<b>每日通報個案檢驗檢查(LOINC)-範例一</b>
 	</h3>
 	<p>
+		<b>檢驗項目名稱</b>：Bacteria identified in Abscess by Aerobe culture <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#595-9) </span>
+	</p>
+	<p>
+		<b>判讀後的檢驗結果</b>：Positive <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\">ObservationInterpretation</a>#POS) </span>
+	</p>
+	<p>
 		<b>檢驗序號</b>：EE2200120001
 	</p>
 	<p>
@@ -245,19 +251,13 @@ Usage: #example
 		<b>檢驗類別</b>：Laboratory <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/observation-category\">ObservationCategoryCodes</a>#laboratory) </span>
 	</p>
 	<p>
-		<b>檢驗項目</b>：Bacteria identified in Abscess by Aerobe culture <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#595-9) </span>
-	</p>
-	<p>
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-case1.html\">Patient/patient-lars-case1</a> \"範例一\"
 	</p>
 	<p>
 		<b>檢驗報告日期時間</b>：2026-11-03 15:00:00+0800
 	</p>
 	<p>
-		<b>檢驗結果</b>：E. coli
-	</p>
-	<p>
-		<b>結果判讀</b>：Positive <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\">ObservationInterpretation</a>#POS) </span>
+		<b>檢驗結果(此範例為文字型資料)</b>：E. coli
 	</p>
 	<p>
 		<b>參考值</b>：ABCDEFG
@@ -304,19 +304,19 @@ Usage: #example
 		<b>訊息事件</b>：Laboratory report <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#11502-2) </span>
 	</p>
 	<p>
-		<b>發送單位</b>：<a href=\"Organization-organization-lars-case1.html\">Organization/organization-lars-case1</a> \"醫事機構-0131060029\"
+		<b>發送單位</b>：<a href=\"Organization-organization-lars-case1.html\">Organization/organization-lars-case1</a> \"醫事機構-0143010011\"
 	</p>
 	<p>
-		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/0131060029
+		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/0143010011
 	</p>
 	<p>
-		<b>訊息焦點</b>：<a href=\"Condition-condition-lars-case1.html\">Condition/condition-lars-case1</a> \"其他乾癬\"
+		<b>訊息焦點</b>：<a href=\"DiagnosticReport-diagnosticreport-lars-case1.html\">DiagnosticReport/diagnosticreport-lars-case1</a> \"每日通報個案檢驗報告-案例一\"
 	</p>
 </div>"
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 * sender = Reference(organization-lars-case1)
-* source.endpoint = "https://cdc.gov.tw/lars/source/0131060029"
-* focus = Reference(condition-lars-case1)
+* source.endpoint = "https://cdc.gov.tw/lars/source/0143010011"
+* focus = Reference(diagnosticreport-lars-case1)
 
 Instance: bundle-lars-case1
 InstanceOf: BundleDailyReport

@@ -37,20 +37,3 @@ Usage: #definition
 * group.element[=].display = "無"
 * group.element[=].target.equivalence = #unmatched
 * group.element[=].target.comment = "LOINC無可對應之代碼，故繼續使用原始代碼S99"
-
-// 以下LARS代碼於對應表中無可對應之LOINC代碼，標記為無對應（noMap）
-
-* group.element[4].code = #S04
-* group.element[=].display = "OrdQn"
-* group.element[=].target.equivalence = #unmatched
-* group.element[=].target.comment = "LOINC無可對應之代碼"
-
-* group.element[5].code = #S05
-* group.element[=].display = "Nar"
-* group.element[=].target.equivalence = #unmatched
-* group.element[=].target.comment = "LOINC無可對應之代碼"
-
-* group.element[6].code = #S06
-* group.element[=].display = "Set"
-* group.element[=].target.equivalence = #unmatched
-* group.element[=].target.comment = "LOINC無可對應之代碼"

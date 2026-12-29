@@ -41,13 +41,13 @@ Usage: #example
 		<b>識別碼型別</b>：National Person Identifier <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#NNxxx) </span>
 	</p>
 	<p>
-		<b>身分證號</b>：A123456789(http://www.moi.gov.tw)
+		<b>身分證號</b>：A100000000(http://www.moi.gov.tw)
 	</p>
 	<p>
 		<b>識別碼型別</b>：Medical record number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#MR) </span>
 	</p>
 	<p>
-		<b>病歷號</b>：88001555
+		<b>病歷號</b>：88001555(https://www.mmh.org.tw)
 	</p>
 	<p>
 		<b>姓名(usual)</b>：TEST
@@ -76,12 +76,12 @@ Usage: #example
 * identifier[idCardNumber].type.coding.code = #NNxxx
 * identifier[idCardNumber].type.coding.display = "National Person Identifier where the xxx is the ISO table 3166 3-character (alphabetic) country code"
 * identifier[idCardNumber].system = "http://www.moi.gov.tw"
-* identifier[idCardNumber].value = "A123456789"
+* identifier[idCardNumber].value = "A100000000"
 * identifier[medicalRecord].use = #official
 * identifier[medicalRecord].type.coding.system = $v2-0203
 * identifier[medicalRecord].type.coding.code = #MR
 * identifier[medicalRecord].type.coding.display = "Medical record number"
-* identifier[medicalRecord].system = "http://terminology.hl7.org/CodeSystem/v2-0203"
+* identifier[medicalRecord].system = "https://www.mmh.org.tw"
 * identifier[medicalRecord].value = "88001555"
 * name[usual].use = #usual
 * name[usual].text = "TEST"
@@ -117,7 +117,7 @@ Usage: #example
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-example.html\">Patient/patient-lars-example</a> \"TEST\"
 	</p>
 	<p>
-		<b>就醫日期</b>：2018-01-23 15:15:00+0800
+		<b>就醫日期</b>：2026-11-03 10:30:00+0800
 	</p>
 	<p>
 		<b>就醫診斷</b>：
@@ -133,7 +133,7 @@ Usage: #example
 * status = #finished
 * class = $ActCode#AMB "ambulatory"
 * subject = Reference(patient-lars-example)
-* period.start = "2018-01-23T15:15:00+08:00"
+* period.start = "2026-11-03T10:30:00+08:00"
 * diagnosis[0].condition = Reference(condition-lars-daily-report-example-1)
 * diagnosis[1].condition = Reference(condition-lars-daily-report-example-2)
 * diagnosis[2].condition = Reference(condition-lars-daily-report-example-3)
@@ -303,18 +303,18 @@ Usage: #example
 		<b>檢驗檢體-血液-TEST</b>
 	</h3>
 	<p>
-		<b>檢體種類</b>：Bld <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-specimen-type-values.html\">CDC-LARS系統-檢體種類</a>#T011) </span>
+		<b>檢體種類</b>：Bld <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP7057-5) </span>
 	</p>
 	<p>
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-example.html\">Patient/patient-lars-example</a> \"TEST\"
 	</p>
 	<p>
-		<b>收件日期</b>：2018-01-23 15:15:00
+		<b>收件日期</b>：2026-11-03 11:30:00+0800
 	</p>
 </div>"
-* type = LARSSpecimenTypeCS#T011 "Bld"
+* type = http://loinc.org#LP7057-5 "Bld"
 * subject = Reference(patient-lars-example)
-* receivedTime = "2018-01-23T15:15:00+08:00"
+* receivedTime = "2026-11-03T11:30:00+08:00"
 
 
 Instance: diagnosticreport-lars-daily-report-case4
@@ -340,7 +340,7 @@ Usage: #example
 		<b>就醫資料</b>：<a href=\"Encounter-encounter-lars-daily-report-example.html\">Encounter/encounter-lars-daily-report-example</a>
 	</p>
 	<p>
-		<b>檢驗開立日期時間</b>：2018-01-23T15:15:00.000+08:00
+		<b>檢驗開立日期時間</b>：2026-11-03T11:00:00+08:00
 	</p>
 	<p>
 		<b>報告單位</b>：<a href=\"Organization-organization-lars-example.html\">Organization/organization-lars-example</a> \"台灣基督長老教會馬偕醫療財團法人馬偕紀念醫院\"
@@ -356,8 +356,8 @@ Usage: #example
 * code = http://loinc.org#11502-2 "Laboratory report"
 * subject = Reference(patient-lars-example)
 * encounter = Reference(encounter-lars-daily-report-example)
-* extension[InspectionCreateTime].valueDateTime = "2018-01-23T15:15:00.000+08:00"
-//* issued = "2018-02-01T11:00:00.000+08:00"
+* extension[InspectionCreateTime].valueDateTime = "2026-11-03T11:00:00+08:00"
+//* issued = "2026-11-03T11:00:00.000+08:00"
 * performer = Reference(organization-lars-example)
 * specimen = Reference(specimen-lars-example)
 * result = Reference(observation-lars-daily-report-loinc-example)
@@ -374,6 +374,12 @@ Usage: #example
 		<b>每日通報個案檢驗檢查(LOINC)-TEST</b>
 	</h3>
 	<p>
+		<b>檢驗項目名稱</b>：Bacteria identified in Blood by Culture <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#600-7) </span>
+	</p>
+	<p>
+		<b>判讀後的檢驗結果</b>：Positive <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\">ObservationInterpretation</a>#POS) </span>
+	</p>
+	<p>
 		<b>檢驗序號</b>：123456789
 	</p>
 	<p>
@@ -383,19 +389,13 @@ Usage: #example
 		<b>檢驗類別</b>：Laboratory <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/observation-category\">ObservationCategoryCodes</a>#laboratory) </span>
 	</p>
 	<p>
-		<b>檢驗項目</b>：Bacteria identified in Blood by Culture <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#600-7) </span>
-	</p>
-	<p>
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-example.html\">Patient/patient-lars-example</a> \"TEST\"
 	</p>
 	<p>
-		<b>檢驗報告日期時間</b>：2018-01-23 15:15:00+0800
+		<b>檢驗報告日期時間</b>：2026-11-03 15:00:00+0800
 	</p>
 	<p>
-		<b>檢驗結果</b>：Salmonella enterica
-	</p>
-	<p>
-		<b>結果判讀</b>：Positive <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\">ObservationInterpretation</a>#POS) </span>
+		<b>檢驗結果(此範例為文字型資料)</b>：Salmonella enterica
 	</p>
 	<p>
 		<b>參考值</b>：無參考值
@@ -415,7 +415,7 @@ Usage: #example
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
 * code.coding[LOINCObservationCode] = $LOINC#600-7 "Bacteria identified in Blood by Culture"
 * subject = Reference(patient-lars-example)
-* issued = "2018-01-23T15:15:00.000+08:00"
+* issued = "2026-11-03T15:00:00.000+08:00"
 * valueString = "Salmonella enterica"
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#POS "Positive"
 * referenceRange.text = "無參考值"
@@ -435,7 +435,10 @@ Usage: #example
 		<b>每日通報個案檢驗檢查(無適用LOINC Code)-TEST</b>
 	</h3>
 	<p>
-		<b>LOINC檢驗項目名稱</b>：Salmonella sp Ab <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-loinc-Component-values.html\">CDC-LARS系統-檢驗項目</a>#Salmsp002) </span>
+		<b>檢驗項目名稱</b>：Salmonella sp Ab <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP39682-7) </span>
+	</p>
+	<p>
+		<b>判讀後的檢驗結果</b>：Positive <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\">ObservationInterpretation</a>#POS) </span>
 	</p>
 	<p>
 		<b>LOINC檢驗時間屬性</b>：Pt
@@ -456,22 +459,19 @@ Usage: #example
 		<b>檢驗類別</b>：Laboratory <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/observation-category\">ObservationCategoryCodes</a>#laboratory) </span>
 	</p>
 	<p>
-		<b>檢驗項目</b>：無LOINC code可對應使用 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-code-values.html\">CDC-LARS系統代碼</a>#99999) </span>
+		<b>檢驗項目代碼(固定填99999)</b>：無LOINC code可對應使用 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-code-values.html\">CDC-LARS系統代碼</a>#99999) </span>
 	</p>
 	<p>
 		<b>個案資料</b>：<a href=\"Patient-patient-lars-example.html\">Patient/patient-lars-example</a> \"TEST\"
 	</p>
 	<p>
-		<b>檢驗報告日期時間</b>：2018-01-23 15:15:00+0800
+		<b>檢驗報告日期時間</b>：2026-11-03 15:00:00+0800
 	</p>
 	<p>
-		<b>檢驗結果</b>：160 titer
+		<b>檢驗結果(此範例為數值型資料)</b>：160 titer
 	</p>
 	<p>
-		<b>結果判讀</b>：Positive <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation\">ObservationInterpretation</a>#POS) </span>
-	</p>
-	<p>
-		<b>檢驗方法</b>：Agglutination <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-lars-lab-method-values.html\">CDC-LARS系統-檢驗方法</a>#M012) </span>
+		<b>檢驗方法</b>：Aggl <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://loinc.org\">LOINC</a>#LP6106-1) </span>
 	</p>
 	<p>
 		<b>參考值</b>：&lt;1:80
@@ -495,11 +495,11 @@ Usage: #example
 * category[twcore] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory "Laboratory"
 * code.coding[LARSLOINCObservationCode] = LARSCodeCS#99999 "無LOINC code可對應使用"
 * subject = Reference(patient-lars-example)
-* issued = "2018-01-23T15:15:00.000+08:00"
+* issued = "2026-11-03T15:00:00.000+08:00"
 * valueQuantity.value = 160
 * valueQuantity.unit = "titer"
 * interpretation = http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#POS "Positive"
-* method = LARSLabMethodCS#M012 "Agglutination"
+* method = http://loinc.org#LP6106-1 "Aggl"
 * referenceRange.text = "<1:80"
 * note.text = "##01"
 * specimen = Reference(specimen-lars-example)
@@ -525,22 +525,22 @@ Usage: #example
 		<b>訊息來源端點</b>：https://cdc.gov.tw/lars/source/1101100011
 	</p>
 	<p>
-		<b>訊息焦點</b>：<a href=\"Condition-condition-lars-daily-report-example-1.html\">Condition/condition-lars-daily-report-example-1</a> \"沙門桿菌腸炎\"
+		<b>訊息焦點</b>：<a href=\"DiagnosticReport-diagnosticreport-lars-daily-report-case4.html\">DiagnosticReport/diagnosticreport-lars-daily-report-case4</a> \"每日通報個案檢驗報告-案例四\"
 	</p>
 </div>"
 * eventCoding = http://loinc.org#11502-2 "Laboratory report"
 * sender = Reference(organization-lars-example)
 * source.endpoint = "https://cdc.gov.tw/lars/source/1101100011"
-* focus = Reference(condition-lars-daily-report-example-1)
+* focus = Reference(diagnosticreport-lars-daily-report-case4)
 
 Instance: bundle-lars-daily-report-example
 InstanceOf: BundleDailyReport
 Title: "實驗室傳染病每日通報個案上傳-案例四"
 Description: "依據實驗室傳染病每日通報個案上傳(Bundle DailyReport LARS)Profile 呈現案例四之每日通報上傳訊息，內含通報訊息表頭、醫事機構、個案、就醫、檢驗疾病、檢驗報告、檢驗檢查及檢體資料。"
 Usage: #example
-* identifier.value = "20180201000001"
+* identifier.value = "20261104000004"
 * type = #message
-* timestamp = "2018-02-01T11:30:00+08:00"
+* timestamp = "2026-11-04T13:40:00+08:00"
 * entry[0].fullUrl = "https://cdc.gov.tw/lars/MessageHeader/messageheader-lars-daily-report-example"
 * entry[0].resource = messageheader-lars-daily-report-example
 * entry[1].fullUrl = "https://cdc.gov.tw/lars/Organization/organization-lars-example"

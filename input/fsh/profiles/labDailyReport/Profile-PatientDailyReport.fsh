@@ -3,7 +3,7 @@ Parent: TWCorePatient
 Id: patient-lars-daily-report
 Title: "每日通報個案基本資料(Patient DailyReport LARS)"
 Description: "此每日通報個案基本資料(Patient DailyReport LARS)Profile 說明本IG如何進一步定義臺灣核心-病患(TW Core Patient) Profile以呈現實驗室傳染病自動通報之個案基本資料。"
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 
 
 * name 1..1

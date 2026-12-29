@@ -1,7 +1,7 @@
 ValueSet: LOINCSystemLARSVS
 Id: loinc-lars-system-values
-Title: "LOINC System + CDC-LARS系統-檢體種類值集"
-Description: "「LOINC System + CDC-LARS系統-檢體種類」值集，依「LARS檢體種類代碼對應LOINC System」對應表建立：已對應者使用LOINC代碼，LOINC無可對應者繼續使用LARS原始代碼，另納入未列於對應表之LOINC代碼；資料所屬單位：衛生福利部疾病管制署。"
+Title: "LARS系統 LOINC System"
+Description: "「LARS系統 LOINC System」值集，係依據「LARS檢體種類代碼對應LOINC System」對應表建立。每月定期檢視本值集之代碼範圍，並依據 LOINC 官方版本發布及代碼異動情形，評估是否進行更新。資料所屬單位：衛生福利部疾病管制署。"
 
 * ^version = "1.0.0"
 * ^experimental = false

@@ -10,7 +10,7 @@ Description: """此每日通報個案檢驗檢查Code=99999(Observation DailyRep
 
 - **無合適的LOINC代碼**：使用[每日通報個案檢驗檢查Code=99999(Observation DailyReport LARS)](StructureDefinition-observation-lars-daily-report.html)，`Observation.code` 固定填 `99999`（無LOINC code可對應使用）（即本Profile）
 """
-* ^version = "0.0.1"
+* ^version = "1.0.0"
 
 
 * identifier ^short = "檢驗序號，醫院內部唯一的檢驗代碼。醫院端可自行組合所有相關代碼後上傳。例：檢驗管號+檢驗序號。"
@@ -21,11 +21,12 @@ Description: """此每日通報個案檢驗檢查Code=99999(Observation DailyRep
 * code 1..1 MS
 * code.coding ^slicing.discriminator.type = #pattern
 * code.coding ^slicing.discriminator.path = "system"
-* code.coding ^slicing.rules = #open
+* code.coding ^slicing.rules = #closed
+* code.coding 1..1
 * code.coding contains 
     LARSLOINCObservationCode 1..1 MS
-* code.coding[LARSLOINCObservationCode] ^short = "無適用LOINC Code"
-* code.coding[LARSLOINCObservationCode] 1..
+* code.coding[LARSLOINCObservationCode] ^short = "無適用LOINC Code，固定填99999；檢驗項目名稱請填於extension:loinc的loincComponent"
+* code.coding[LARSLOINCObservationCode] 1..1
 * code.coding[LARSLOINCObservationCode] from LARSNoLOINCCodeVS (required)
 * code.coding[LARSLOINCObservationCode].system = "https://cdc.gov.tw/lars/CodeSystem/lars-code-values"
 * code.coding[LARSLOINCObservationCode].code = #99999
@@ -35,13 +36,14 @@ Description: """此每日通報個案檢驗檢查Code=99999(Observation DailyRep
 * subject ^short = "個案資料"
 
 * method 1..1 MS 
-* method ^short = "LOINC檢驗方法，即LOINC Method；若無法填寫請填入 M999:NULL (Method not specified)。"
-* method from LARSLabMethodVS (required)
+* method ^short = "LOINC檢驗方法，即LOINC Method；請優先填入LOINC代碼，若無適用之LOINC代碼，請填入 M999:[Method not specified]。"
+* method from LOINCMethodLARSVS (required)
 
 * issued 1..1 MS
 * issued ^short = "檢驗報告日期時間(發檢驗報告後7日內須將資料上傳)，格式為YYYY-MM-DDThh:mm:ss.sss+zz:zz，如：2025-11-20T14:30:00.000+08:00。"
 
 * value[x] 1..1 MS
+* value[x] ^short = "檢驗結果，檢驗報告的原始數值或文字"
 * value[x] only Quantity or string
 
 * valueQuantity.value 1..1 MS
@@ -51,7 +53,7 @@ Description: """此每日通報個案檢驗檢查Code=99999(Observation DailyRep
 * valueQuantity.unit ^short = "測量單位，例：CPM、titer、mIU/mL"
 
 * valueString MS
-* valueString ^short = "檢驗結果，填入文字描述；使用本型別時，來源測量單位預設為99（無測量單位）"
+* valueString ^short = "檢驗結果，填入檢驗報告的原始文字描述；使用本型別時，來源測量單位預設為99（無測量單位）"
 
 * interpretation 1..1 MS
 * interpretation ^short = "判讀後的檢驗結果，經過與檢驗參考值比對後的檢驗結果；POS:陽性 | NEG:陰性。"
@@ -73,12 +75,12 @@ Description: """此每日通報個案檢驗檢查Code=99999(Observation DailyRep
 """
 
 * specimen 1..1 MS
-* specimen ^short = "LOINC檢體種類，即LOINC System；若無法填寫請填入 T999:XXX (To be specified in another part of the message)。"
+* specimen ^short = "LOINC檢體種類，即LOINC System；若無法填寫請填入 LP7735-6:XXX (To be specified in another part of the message)。"
 * specimen only Reference(SpecimenDailyReport)
 
 * extension 1..1 MS
 * extension contains LOINCInfo named loinc 1..1 MS
-* extension[loinc] ^short = "LOINC代碼及檢驗時間、測量單位與檢驗單位屬性"
+* extension[loinc] ^short = "檢驗項目名稱及檢驗時間、測量單位與檢驗單位屬性"
 
 
 

@@ -2,7 +2,7 @@ Logical: RlabMonthlyReportModel
 Id: LabMonthlyReportModel
 Title: "實驗室資料自動通報之每日總收件數(labMonthlyReport)之資料模型"
 Description: "實驗室資料自動通報之每日總收件數(labMonthlyReport)之資料模型"
-* ^version = "0.1.0"
+* ^version = "1.0.0"
 
 * hospital 1..1 string "醫事機構代碼" "醫事機構代碼"
 * hospital ^example.label = "醫事機構代碼"
