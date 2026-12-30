@@ -37,18 +37,19 @@ Usage: #example
 	<h3>
 		<b>個案資料-TEST</b>
 	</h3>
-	<p>
-		<b>識別碼型別</b>：National Person Identifier <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#NNxxx) </span>
-	</p>
-	<p>
-		<b>身分證號</b>：A100000000(http://www.moi.gov.tw)
-	</p>
-	<p>
-		<b>識別碼型別</b>：Medical record number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#MR) </span>
-	</p>
-	<p>
-		<b>病歷號</b>：88001555(https://www.mmh.org.tw)
-	</p>
+	<blockquote>
+		<p>
+			<b>識別碼型別</b>：National Person Identifier <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#NNxxx) </span><br />
+			<b>身分證號</b>：A100000000 (http://www.moi.gov.tw)
+		</p>
+	</blockquote>
+	<blockquote>
+		<p>
+			<b>識別碼型別</b>：Medical record number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#MR) </span><br />
+			<b>病歷號</b>：88001555 (https://www.mmh.org.tw)<br />
+			<b><i>※此病歷號之system僅供範例參考，實際填寫時，醫院應使用自身的病歷號命名系統（NamingSystem）URI。</i></b>
+		</p>
+	</blockquote>
 	<p>
 		<b>姓名(usual)</b>：TEST
 	</p>

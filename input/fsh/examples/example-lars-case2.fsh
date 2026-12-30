@@ -38,14 +38,19 @@ Usage: #example
 	<h3>
 		<b>個案資料-範例二</b>
 	</h3>
-	<p>
-		<b>識別碼型別</b>：Temporary Living Subject Number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#PNT) </span>
-		<b>暫時證號(本國人大於6個月)</b>：BB115042801(http://terminology.hl7.org/CodeSystem/v2-0203)
-	</p>
-	<p>
-		<b>識別碼型別</b>：Medical record number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#MR) </span>
-		<b>病歷號</b>：22345678(https://taipei.tzuchi.com.tw/fhir/identifier/patient-id)
-	</p>
+	<blockquote>
+		<p>
+			<b>識別碼型別</b>：Temporary Living Subject Number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#PNT) </span><br />
+			<b>暫時證號(本國人大於6個月)</b>：BB115042801 (http://terminology.hl7.org/CodeSystem/v2-0203)
+		</p>
+	</blockquote>
+	<blockquote>
+		<p>
+			<b>識別碼型別</b>：Medical record number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#MR) </span><br />
+			<b>病歷號</b>：22345678 (https://taipei.tzuchi.com.tw/fhir/identifier/patient-id)<br />
+			<b><i>※此病歷號之system僅供範例參考，實際填寫時，醫院應使用自身的病歷號命名系統（NamingSystem）URI。</i></b>
+		</p>
+	</blockquote>
 	<p>
 		<b>姓名(usual)</b>：範例二
 	</p>

@@ -15,6 +15,13 @@
 </div>
 
 #### Bundle架構圖
+<p><b>Observation填寫說明：</b>依檢驗項目是否已有適用的LOINC Code，擇一使用對應的Observation Profile：</p>
+<ul>
+    <li><b>有合適LOINC代碼：</b>使用LOINC代碼表達檢驗項目。</li>
+    <li><b>無合適LOINC代碼：</b>使用LOINC六大組成要素（6 Parts）表達檢驗項目。</li>
+</ul>
+<p><b><i>※ 同一筆檢驗結果僅須擇一填寫，不得同時提供兩種Observation。</i></b></p>
+
 <div  style="padding-left: 10px;"> 
 <img class="figure-img img-responsive img-rounded center-block" src="LabDailyReport_request.png" alt="每日個案資料(LabDailyReport)request架構圖" style="display: block;margin-left: auto;margin-right: auto;width: 80%;"/>
 </div>

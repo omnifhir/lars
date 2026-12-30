@@ -38,15 +38,19 @@ Usage: #example
 	<h3>
 		<b>個案資料-範例三</b>
 	</h3>
-
-	<p>
-		<b>識別碼型別</b>：Temporary Living Subject Number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#PNT) </span>
-		<b>暫時證號(外國人)</b>：CC71123101(http://terminology.hl7.org/CodeSystem/v2-0203)
-	</p>
-	<p>
-		<b>識別碼型別</b>：Medical record number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#MR) </span>
-		<b>病歷號</b>：12345678(https://www.tahsda.org.tw)
-	</p>
+	<blockquote>
+		<p>
+			<b>識別碼型別</b>：Temporary Living Subject Number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#PNT) </span><br />
+			<b>暫時證號(外國人)</b>：CC71123101 (http://terminology.hl7.org/CodeSystem/v2-0203)
+		</p>
+	</blockquote>
+	<blockquote>
+		<p>
+			<b>識別碼型別</b>：Medical record number <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://terminology.hl7.org/CodeSystem/v2-0203\">IdentifierType</a>#MR) </span><br />
+			<b>病歷號</b>：12345678 (https://www.tahsda.org.tw)<br />
+			<b><i>※此病歷號之system僅供範例參考，實際填寫時，醫院應使用自身的病歷號命名系統（NamingSystem）URI。</i></b>
+		</p>
+	</blockquote>
 	<p>
 		<b>姓名(usual)</b>：範例三
 	</p>
